@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/12-allocazione-dell-hardware.md", "docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/09-registro-del-montaggio.md", ".claude/memory/decisions.md", ".claude/context/current-work.md"]
-last-verified-commit: 76ec0d2bedcb32371b193e72290d3ef0dbf85123
+last-verified-commit: 5701bbe800f3826da30f24608eb1957b38f66a52
 ---
 
 # Refactor 02 - Inventario reale, obiettivi e RAM con errori

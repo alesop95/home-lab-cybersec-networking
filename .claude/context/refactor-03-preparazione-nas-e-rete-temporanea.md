@@ -1,6 +1,6 @@
 ---
 covers-paths: [".claude/context/STACK.md", ".claude/context/current-work.md", "docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/09-registro-del-montaggio.md", ".claude/memory/decisions.md"]
-last-verified-commit: 76ec0d2bedcb32371b193e72290d3ef0dbf85123
+last-verified-commit: 5701bbe800f3826da30f24608eb1957b38f66a52
 ---
 
 # Refactor03 - Preparazione del NAS e rete temporanea

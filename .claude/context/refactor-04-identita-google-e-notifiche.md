@@ -1,6 +1,6 @@
 ---
 covers-paths: [".claude/memory/decisions.md", "docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/09-registro-del-montaggio.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/16-bisogni-controlli-e-flussi.md"]
-last-verified-commit: 76ec0d2bedcb32371b193e72290d3ef0dbf85123
+last-verified-commit: 5701bbe800f3826da30f24608eb1957b38f66a52
 ---
 
 # Refactor04 - Identità Google e notifiche della casa
