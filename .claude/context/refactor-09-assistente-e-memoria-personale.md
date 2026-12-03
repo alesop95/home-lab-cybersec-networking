@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/17-assistente-personale-hermes-nix-e-memoria.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/06-accesso-remoto-vpn.md"]
-last-verified-commit: 9499dcae3668e49bb1069664176ca459d386fa53
+last-verified-commit: 853d0b8a0d46684efaaae2bff36954e500b622f6
 ---
 
 # Refactor09 - Un assistente ha ambiente, memoria e accessi distinti

@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/20-governo-sicurezza-e-privacy-domestiche.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/21-aggiornamento-e-vulnerabilita-opnsense.md", "AGENTS.md", "tools/sync-codex-skills.py"]
-last-verified-commit: 3c876a64c6530edd1482284575a36ca631cce678
+last-verified-commit: 9a4b82b68c77a3fca932c5956634fe07ca1d0ecb
 ---
 
 # Refactor12 - Una dichiarazione di copertura deve avere una prova

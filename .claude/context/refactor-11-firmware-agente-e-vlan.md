@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/19-microcontrollori-microserver-e-laboratorio-browser.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/17-assistente-personale-hermes-nix-e-memoria.md"]
-last-verified-commit: 3c876a64c6530edd1482284575a36ca631cce678
+last-verified-commit: 9a4b82b68c77a3fca932c5956634fe07ca1d0ecb
 ---
 
 # Refactor11 - Un nodo che dorme e un assistente sempre pronto
