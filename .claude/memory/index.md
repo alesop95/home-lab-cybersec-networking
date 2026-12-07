@@ -62,7 +62,7 @@ Il remoto non è da collegare: esiste già, e la storia fino a `e897797` è già
 
 Nel commit `2d3dc2c` la regola sull'identità git conteneva, in chiaro, la casella di posta di lavoro e il nome dell'organizzazione di lavoro dell'autore, oltre alla casella personale e all'utente GitHub. L'allineamento al template del 24/08/2026 li ha sostituiti con segnaposto nell'albero di lavoro, quindi da questo commit in avanti il tree è pulito, ma la storia li conserva e resta consultabile. La casella personale e l'utente GitHub coincidono con i metadati di ogni commit e non sono quindi un'esposizione aggiuntiva; la casella di lavoro e il nome dell'organizzazione lo sono.
 
-Il 07/10/2026 la storia è stata bonificata e pubblicata con push forzato: i valori sono sostituiti da segnaposto e l'albero di HEAD è rimasto identico. Il backup mirror dell'originale è in `E:/_backup-git/`. I vecchi commit restano raggiungibili per hash su GitHub finché la piattaforma non li elimina. Il repository risulta pubblico all'API di GitHub, con zero fork. Il dettaglio è nel work-log del 07/10/2026.
+Il 07/10/2026 la storia è stata bonificata e pubblicata con push forzato: i valori sono sostituiti da segnaposto e l'albero di HEAD è rimasto identico. Il backup mirror dell'originale stava in `E:/_backup-git/` ed è stato rimosso il 20/11/2026: conteneva proprio i valori tolti dalla bonifica, e la storia bonificata era pubblicata e verificata da sei settimane. I vecchi commit restano raggiungibili per hash su GitHub finché la piattaforma non li elimina. Il repository risulta pubblico all'API di GitHub, con zero fork. Il dettaglio è nel work-log del 07/10/2026.
 
 ## La cosa da sapere prima di ogni altra
 
