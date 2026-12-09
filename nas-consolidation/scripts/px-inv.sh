@@ -60,6 +60,6 @@ for s in local; do
   api "/nodes/pve/storage/$s/content?content=iso" | python -c "
 import json,sys
 d=json.load(sys.stdin).get('data') or []
-for i in X: print(f\"  {i['volid']:<60} {i.get('size',0)/2**30:6.2f}GB\")
+for i in d: print(f\"  {i['volid']:<60} {i.get('size',0)/2**30:6.2f}GB\")
 " 2>/dev/null
 done
