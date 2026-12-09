@@ -1,8 +1,12 @@
-# Interroga Proxmox in sola lettura usando il token in X:\cartella-lavoro-1\.env
+# Interroga Proxmox in sola lettura usando il token del file .env privato: il percorso sta nella
+# variabile PROXMOX_ENV_FILE oppure nella prima riga di _notes/proxmox-env.txt.
 # Non stampa mai il token.
 
 $cfg = @{}
-Get-Content 'X:\cartella-lavoro-1\.env' | ForEach-Object {
+$envFile = $env:PROXMOX_ENV_FILE
+if (-not $envFile) { $priv = Join-Path $PSScriptRoot '..\..\_notes\proxmox-env.txt'; if (Test-Path -LiteralPath $priv) { $envFile = (Get-Content -LiteralPath $priv -TotalCount 1).Trim() } }
+if (-not $envFile -or -not (Test-Path -LiteralPath $envFile)) { Write-Error 'manca il file .env: impostare PROXMOX_ENV_FILE o _notes/proxmox-env.txt'; exit 2 }
+Get-Content -LiteralPath $envFile | ForEach-Object {
   if ($_ -match '^\s*([A-Za-z0-9_]+)\s*=\s*(.+)$') {
     $cfg[$Matches[1]] = $Matches[2].Trim().Trim('"').Trim("'")
   }
