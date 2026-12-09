@@ -1,12 +1,12 @@
 ---
-generated-from-commit: 86b5c8a61a55a48997d7757592aa4d91da9e8581
+generated-from-commit: b1b479b1c5e8a6b1e16466422217a6739ba54ff7
 generated-from-branch: main
 generated-date: 2026-08-25
 covers-paths:
   - tools/**
   - docs/**
   - .claude/rules/**
-last-verified-commit: ee63b19
+last-verified-commit: 4290b75
 ---
 
 # Stack del progetto

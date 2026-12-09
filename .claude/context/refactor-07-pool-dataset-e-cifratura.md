@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/16-bisogni-controlli-e-flussi.md", "docs/03-spunti-di-sviluppo/05-strategia-di-backup/10-configurazione-truenas-e-cambio-hardware.md"]
-last-verified-commit: ff66366821315253df97be4a74e6b693618940f7
+last-verified-commit: e1cb855744ee4afa8ddbc277c77f85d3c503d240
 ---
 
 # Refactor07 - Pool, dataset e cifratura hanno confini diversi

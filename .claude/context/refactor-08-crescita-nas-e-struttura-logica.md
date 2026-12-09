@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/11-crescita-del-nas-e-indipendenza-dall-hardware.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/12-allocazione-dell-hardware.md", ".claude/memory/decisions.md"]
-last-verified-commit: 853d0b8a0d46684efaaae2bff36954e500b622f6
+last-verified-commit: 7ff072b897c4c0ffde20ca64db3dde1d424596f2
 ---
 
 # Refactor08 - Far crescere l’hardware mantenendo la struttura logica

@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/18-nordvpn-account-condiviso-e-confini-domestici.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/06-accesso-remoto-vpn.md", "docs/04-concetti-generali/09-che-cosa-non-e-una-vpn.md"]
-last-verified-commit: 46e57d2717892094b34dc3577fbd51e258582b68
+last-verified-commit: 2325d791e748746c8e767fbe2e34fcbeb413c537
 ---
 
 # Refactor10 - Uscire con una VPN e rientrare a casa richiedono confini diversi

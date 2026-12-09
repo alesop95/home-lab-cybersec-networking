@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/23-studio-home-lab/15-cloudflare-zero-trust-e-alternative.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/16-bisogni-controlli-e-flussi.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/08-regole-fra-le-zone.md", "docs/03-spunti-di-sviluppo/23-studio-home-lab/09-accesso-amministrativo.md"]
-last-verified-commit: dde942ef37b5b3160520d60bf2c3308ae2f7f00b
+last-verified-commit: 6276926ae2d6f111818b44580c1340283e6e63c5
 ---
 
 # Refactor 01 - Distinguere bisogno, collegamento e decisione di accesso

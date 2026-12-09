@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/08-valutazione-openmediavault.md", "docs/03-spunti-di-sviluppo/02-storage-di-rete-nas/03-consolidamento-di-quattro-desktop-dismessi-in-un-nas.md", ".claude/memory/decisions.md"]
-last-verified-commit: 235a88397bafb49d8c557923c1792447390a71cd
+last-verified-commit: a04be2a10be5a8dda78d2d8f5412b219b33c3fdf
 ---
 
 # Refactor05 - Capire perché manteniamo TrueNAS

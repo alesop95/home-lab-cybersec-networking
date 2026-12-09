@@ -1,6 +1,6 @@
 ---
 covers-paths: ["docs/03-spunti-di-sviluppo/05-strategia-di-backup/10-configurazione-truenas-e-cambio-hardware.md", "docs/03-spunti-di-sviluppo/05-strategia-di-backup/04-procedure-di-backup-e-ripristino.md", ".claude/memory/decisions.md"]
-last-verified-commit: 235a88397bafb49d8c557923c1792447390a71cd
+last-verified-commit: a04be2a10be5a8dda78d2d8f5412b219b33c3fdf
 ---
 
 # Refactor06 - Le impostazioni devono sopravvivere alla macchina

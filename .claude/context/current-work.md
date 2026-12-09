@@ -1,11 +1,11 @@
 ---
-generated-from-commit: 4245e21
+generated-from-commit: 6e73b05
 generated-from-branch: main
 generated-date: 2026-10-07
 covers-paths:
   - docs/**
   - .claude/**
-last-verified-commit: ee63b19
+last-verified-commit: 4290b75
 ---
 
 # Lavoro corrente
