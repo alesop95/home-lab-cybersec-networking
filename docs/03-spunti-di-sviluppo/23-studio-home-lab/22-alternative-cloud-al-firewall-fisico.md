@@ -6,11 +6,11 @@ Ritorno allo [studio](README.md). Studio del 22/12/2026, richiesto dal proprieta
 
 Nessun servizio cloud gratuito fra quelli letti sostituisce tutto OPNsense. Il cloud gratuito copre il filtro DNS, il filtro web dei dispositivi personali e l'accesso da fuori casa. Non copre la separazione fra le reti di casa, perché il traffico fra due VLAN non esce mai verso Internet e serve un apparato locale che lo smisti.
 
-La soluzione è in due tempi. Subito, a costo zero, il firewall resta spento e i suoi compiti utili oggi passano al Seven, a NextDNS e a Tailscale. Quando arriveranno switch e access point, la separazione fra VLAN si affida a un piccolo router da pochi watt invece che al PC.
+La soluzione è in due tempi. Subito, a costo zero, il firewall resta spento e i suoi compiti utili oggi passano al Seven, a NextDNS e a Tailscale. Chi separerà le VLAN quando arriveranno switch e access point è da decidere: la scelta del router dedicato è ritirata.
 
 ## Quanto costa oggi il PC firewall
 
-Il costo è calcolato con il motore privato delle bollette della fornitura di casa: differenza fra il costo annuo con e senza la macchina, ore ripartite per fascia, prezzi medi da gennaio ad agosto 2026, che sono gli ultimi registrati nel motore, e tariffe regolate dell'ultimo trimestre disponibile. Le festività infrasettimanali sono contate come giorni feriali. Le prove interne del motore sono passate.
+Il costo è calcolato con il motore privato delle bollette della fornitura di casa: differenza fra il costo annuo con e senza la macchina, ore ripartite per fascia, prezzi medi da gennaio ad agosto 2026, che sono gli ultimi registrati nel motore, e tariffe regolate dell'ultimo trimestre disponibile. I 38 W sono la somma di valori ipotizzati per componente: il modello di i3, la scheda madre e l'alimentatore non sono censiti, quindi il costo è indicativo. Le festività infrasettimanali sono contate come giorni feriali. Le prove interne del motore sono passate.
 
 La potenza di 38 W è invece una stima della [scheda OPNsense](../10-firewall-before-the-switch/02-soluzione-professionale-con-opnsense-25-7.md), non una misura alla presa. Il costo le è proporzionale, quindi la prima verifica utile è un wattmetro.
 
@@ -76,13 +76,15 @@ Il progetto prevede sei VLAN, e per filtrarne il traffico serve un punto di cont
 | OPNsense come macchina virtuale sul futuro server Proxmox | da misurare; conviene solo se il server resta comunque acceso | firewall e servizi cadono insieme; servono le schede di rete adatte |
 | routing fra VLAN sullo switch XMG1915-10EP | nessun apparato in più | la scheda tecnica elenca il routing ma non filtri per indirizzo IP: instraderebbe fra le zone senza poterle separare |
 
-Il router dedicato è la scelta adottata. Rispetto al PC sempre acceso toglie fra 70 e 77 euro l'anno, quindi si ripaga in circa un anno se il prezzo al dettaglio, IVA compresa, resta in quell'ordine. Il prezzo in Italia non è stato verificato. La terza strada va esclusa per la separazione fino a prova contraria sul manuale completo.
+Il router dedicato era stato scelto ed è stato ritirato lo stesso giorno: la decisione è aperta. Rispetto al PC sempre acceso toglie fra 70 e 77 euro l'anno, quindi si ripaga in circa un anno se il prezzo al dettaglio, IVA compresa, resta in quell'ordine. Il prezzo in Italia non è stato verificato. La terza strada va esclusa per la separazione fino a prova contraria sul manuale completo.
+
+Aggiornamento dello stesso giorno. Il proprietario vuole superare 1 Gbps e scarta per il prezzo UniFi Cloud Gateway Max. Restano esclusi per la velocità Cloud Gateway Ultra e hEX S. Il confronto aggiornato è in [La rete completa e le VLAN](23-rete-completa-e-vlan.md).
 
 ## La soluzione adottata
 
 Nel primo tempo non si compra niente. Il PC firewall resta spento: il proprietario conferma il 22/12/2026 che non gli è collegato nulla e che lo switch è ancora da comprare. Il Seven continua a bloccare gli ingressi, NextDNS filtra i dispositivi personali e Tailscale li collega fra loro. Si evitano gli 81-89 euro l'anno stimati per il funzionamento continuo.
 
-Nel secondo tempo arrivano lo switch XMG1915-10EP e i due NWA130BE, e la rete è quella già progettata: stesse VLAN, zone e regole. Il proprietario conferma che comprerà lo switch. Cambia un solo apparato, cioè un router dedicato da pochi watt al posto del PC. Il modello è da scegliere nello studio della rete, e le VLAN si attivano quando c'è. L'OPNsense fisico rimane disponibile come laboratorio, da accendere quando lo si studia.
+Nel secondo tempo arrivano lo switch XMG1915-10EP e i due NWA130BE, e la rete è quella già progettata: stesse VLAN, zone e regole. Il proprietario conferma che comprerà lo switch. Resta aperto quale macchina separa le VLAN: il PC OPNsense, OPNsense sul server Proxmox, che il piano prevede sempre acceso, oppure un router dedicato. Si decide guardando insieme quali macchine restano accese. Il proprietario vuole riusare le due TX201 in un PC fisso. L'OPNsense fisico rimane disponibile come laboratorio, da accendere quando lo si studia.
 
 ## Messa in opera del primo tempo
 

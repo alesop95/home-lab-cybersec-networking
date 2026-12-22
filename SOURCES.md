@@ -344,6 +344,10 @@ Le voci seguenti sono consultate il 22/09/2026 salvo indicazione diversa. La let
 | S309 | https://tailscale.com/kb/1218/nextdns | documentazione ufficiale letta il 22/12/2026 | NextDNS come nameserver globale della rete Tailscale, passi e metadati inviati; [studio 22](docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md) |
 | S310 | https://tailscale.com/kb/1105/other-vpns | documentazione ufficiale letta il 22/12/2026 | Android e iOS ammettono una sola VPN attiva; [studio 22](docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md) |
 | S311 | https://tailscale.com/kb/1019/subnets | documentazione ufficiale letta il 22/12/2026 | router di sottorete disponibile in tutti i piani; [studio 22](docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md) |
+| S312 | https://techspecs.ui.com/unifi/cloud-gateways/ucg-ultra | scheda ufficiale letta il 22/12/2026 | una porta 2,5 GbE e quattro da 1 GbE, 6,2 W massimi, IPS 1 Gbps; [rete completa](docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md) |
+| S313 | https://techspecs.ui.com/unifi/cloud-gateways/ucg-max | scheda ufficiale letta il 22/12/2026 | cinque porte 2,5 GbE, 16,1 W massimi, IPS 2,3 Gbps; [rete completa](docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md) |
+| S314 | https://eu.store.ui.com/eu/en/products/ucg-ultra | negozio ufficiale letto il 22/12/2026 | 118,80 euro con IVA; [rete completa](docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md) |
+| S315 | https://www.bpm-power.com/it/online/componenti-pc/firewall/gateway-ubiquiti-unifi-cloud-b2218267 | risultato di ricerca del 22/12/2026, pagina non aperta | UCG-Max 512 GB a 315,39 euro con IVA; [rete completa](docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md) |
 
 ## Materiali locali che non devono sparire dal quadro
 

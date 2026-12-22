@@ -14,6 +14,8 @@ last-verified-commit: 4290b75
 
 > Diagrammi testuali della catena WAN e della segmentazione interna, ricavati dalla documentazione sotto `docs/`. Sono versionati e diffabili, a differenza di un file di disegno binario. Lo schema definitivo in draw.io resta da produrre e non sostituisce questi diagrammi: li affianca.
 
+Dal 22/12/2026 la vista d'insieme aggiornata è [La rete completa e le VLAN](../../../docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md): dove qui si legge OPNsense su i3, l'apparato è da scegliere (ADR-051, ADR-052).
+
 ## La catena fisica, com'è oggi
 
 Questa è la catena imposta dal vincolo dell'operatore, non una scelta di progetto. La fibra termina su una presa ottica, da lì una bretella ottica raggiunge il terminale di rete ottico che converte in Ethernet, e da quel punto in avanti è rete dati normale.

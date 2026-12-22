@@ -66,3 +66,6 @@ tools/redactions.json
 !/tools/accents-exclude.txt
 !/tools/dashes-exclude.txt
 !/tools/controlli-progetto.txt
+
+# vista Obsidian del progetto: si ricrea con vault-progetto.py crea
+_vault/

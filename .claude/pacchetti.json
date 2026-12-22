@@ -359,9 +359,15 @@
       "motivo": "già coperto da work-log e registro del montaggio"
     },
     "vault-di-progetto": {
-      "stato": "rimandato",
+      "stato": "adottato",
       "data": "2026-12-22",
-      "motivo": "alla tappa brain del piano, P24"
+      "motivo": "richiesto dal proprietario per vedere insieme memoria, schede e documentazione",
+      "file": [
+        {
+          "origine": ".claude/templates/vault-di-progetto/tools/vault-progetto.py",
+          "destinazione": "tools/vault-progetto.py"
+        }
+      ]
     },
     "veeam-linux": {
       "stato": "rimandato",

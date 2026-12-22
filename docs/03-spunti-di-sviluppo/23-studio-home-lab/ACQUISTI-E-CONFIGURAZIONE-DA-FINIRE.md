@@ -59,4 +59,4 @@ La guida operativa completa è [qui](05-guida-configurazione-opnsense-in-casa.md
 
 ## Prima di comprare lo switch, 22/12/2026
 
-Switch 10EP e due access point restano la scelta e si comprano. Con ADR-051 si aggiunge un router dedicato da pochi watt, che separa le VLAN al posto del PC OPNsense. Candidato letto finora: MikroTik hEX S 2025; modello e prezzo italiano da verificare prima dell'ordine. Dettaglio nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).
+Switch 10EP e due access point restano la scelta e si comprano. Il firewall è da scegliere, con due porte da 2,5 Gbps e un prezzo sotto UniFi Cloud Gateway Max: i criteri sono in [La rete completa e le VLAN](23-rete-completa-e-vlan.md). Dettaglio nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).

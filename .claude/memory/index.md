@@ -4,7 +4,7 @@
 
 ## Punto del 22/12/2026
 
-HEAD c5755f1 su main, passata del template 524d5a8 già committata. ADR-051: firewall fisico spento, NextDNS dentro Tailscale come primo tempo, rete e VLAN come già progettate, con un router dedicato da pochi watt al posto del PC; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: configurazione del primo tempo, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
+HEAD abb38b5 su main, passata del template 524d5a8 già committata. ADR-051 corretta: firewall fisico spento, router dedicato ritirato, firewall oltre 1 Gbps da scegliere, ADR-052; punto di partenza per la rete [La rete completa e le VLAN](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md); vault Obsidian in `_vault/`; ordine dei lavori come nel piano 04, prima Windows e NAS; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: hardware del PC firewall da leggere, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
 
 ## Correzione della consegna,18/11/2026
 

@@ -2174,3 +2174,23 @@ Verifica della ripresa. Confronto fra bcd0edb, chiusura del 18/11, e c5755f1: ne
 **Didattica:** nessuna, installazione di strumenti e correzione di una formulazione.
 
 **Template:** nessuna.
+
+## 2026-12-22 (4), i3 del firewall non censito e router ritirato (2026-12-22T15:55:17+01:00)
+
+Rilette le trentuno fotografie dell'installazione: ricavati chipset Intel serie 100, SSD Kingston SA400S37120G e masterizzatore; processore, scheda madre, RAM e alimentatore non si vedono. I 38 W poggiano quindi su valori generici. Aggiornate scheda NET-04, verbale e allocazione.
+
+ADR-051 corretta: ritirata la scelta del router dedicato, contestata dal proprietario. Corretto anche l'ordine dei lavori detto in sessione, che metteva il server prima della rete: nel piano 04 vengono Windows, NAS, firewall, switch e AP, poi server.
+
+**Didattica:** nessuna, correzione di una decisione non ancora attuata.
+
+**Template:** nessuna.
+
+## 2026-12-22 (5), rete completa, vault e riordino (2026-12-22T16:08:32+01:00)
+
+Il proprietario scarta UniFi Ultra, perché vuole superare 1 Gbps, e Max, per il prezzo: ADR-052. Scritto il documento unico della rete con topologia, VLAN, permessi, velocità, strade per il firewall e acquisti. Versione impaginata con il design system privato in `_notes/documenti-rete/`, generata dal documento.
+
+Installato `vault-di-progetto`: trenta prove passate, vault verificato con zero problemi; l'apertura in Obsidian resta al proprietario. Tolti sette file che contenevano il solo titolo segnaposto e corretti gli indici. Corretto il disegno della topologia, che dava OPNsense su i3 come firewall. In `_notes/` gli script di novembre e le copie vecchie della ripresa sono in `archivio/`. Un subagent ha letto le schede dei firewall.
+
+**Didattica:** nessuna, requisito e riordino senza una nuova soluzione tecnica.
+
+**Template:** nessuna.

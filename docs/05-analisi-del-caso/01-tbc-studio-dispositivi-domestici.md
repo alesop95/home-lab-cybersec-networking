@@ -180,7 +180,7 @@ E per le specifiche Windows l’edizione è Windows 11 Pro - Versione: 24H2 - Da
 
 **Identità.** categoria firewall; PC x86 assemblato; amministrato dall'utente
 
-**Sistema.** OPNsense 25.7, installato il 16/01/2026 e non configurato; Intel Core i3 di settima generazione; 8 GB; SSD da 120 GB
+**Sistema.** OPNsense 25.7, installato il 16/01/2026 e non configurato; Intel Core i3 di settima generazione, modello da leggere; piattaforma Intel serie 100, letta dal log di avvio; scheda madre e alimentatore da leggere; 8 GB, tipo e numero di moduli da leggere; SSD Kingston SA400S37120G da 120 GB; masterizzatore HL-DT-ST GH24NSD1
 
 **Rete cablata.** scheda integrata da 1 GbE e due TP-Link TX201 da 2,5 GbE con chip Realtek RTL8125B; corrispondenza fra schede e porte da identificare dalla console
 

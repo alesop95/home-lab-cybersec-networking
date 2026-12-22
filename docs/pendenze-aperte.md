@@ -35,7 +35,7 @@ A queste si aggiungono i titoli rimasti segnaposto, cioè composti da una letter
 
 ## Il vuoto più significativo
 
-La macrosezione `06-progetto-rete-domestica-effettivamente-implementato/` esiste nel sorgente come intestazione con tre sottotitoli segnaposto e nessun contenuto. È la sezione destinata alla rete realizzata, e il fatto che sia vuota è la sintesi più onesta dello stato del progetto: tutto il resto della documentazione è progettazione, confronto fra alternative e censimento, mentre di realizzato c'è l'installazione del sistema operativo del firewall documentata in `verbale-installazione-opnsense.md` e nient'altro.
+La macrosezione `06-progetto-rete-domestica-effettivamente-implementato/` era nel sorgente un'intestazione con tre sottotitoli segnaposto, tolti il 22/12/2026, e contiene ora il solo indice. È la sezione destinata alla rete realizzata, e il fatto che sia vuota è la sintesi più onesta dello stato del progetto: tutto il resto della documentazione è progettazione, confronto fra alternative e censimento, mentre di realizzato c'è l'installazione del sistema operativo del firewall documentata in `verbale-installazione-opnsense.md` e nient'altro.
 
 ## Lavoro residuo sul firewall
 
@@ -266,7 +266,7 @@ Ruolo chiarito dal proprietario: mantenere l’HDD di PC-07 nel Windows per il m
 
 ## Sostituzione del firewall fisico, 22/12/2026
 
-Decisa con ADR-051, da attuare. Primo tempo: account NextDNS e Tailscale, configurazione e prove secondo lo [studio 22](03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Secondo tempo: rete come progettata, con acquisto di switch e access point e scelta del modello di router da pochi watt.
+Aperta. PC firewall spento, ADR-051. Da decidere quale macchina separa le VLAN, guardando insieme firewall, server e NAS; NextDNS e Tailscale nella fase di rete. Prima mancano i modelli di processore, scheda madre, RAM e alimentatore del PC firewall, non leggibili nelle fotografie dell'installazione. Dettaglio nello [studio 22](03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md).
 
 ## Pacchetti del template, 22/12/2026
 
@@ -279,3 +279,7 @@ Aperta. Il proprietario ha dichiarato due schede madri di scorta, raffigurate in
 ## Revisione retroattiva del codice, consegna del 22/12/2026
 
 Aperta. La consegna `9769b83d` chiede di revisionare a lotti il codice scritto prima della regola `revisione-del-codice.md`. Non ancora presa in carico: mancano tre plugin su questo account e l'elenco delle aree.
+
+### Firewall oltre 1 Gbps, 22/12/2026
+
+Aperta, ADR-052. Il firewall di casa deve reggere più di 1 Gbps con due porte da 2,5 Gbps, consumare poco e costare meno di UniFi Cloud Gateway Max. Da studiare i mini PC con porte da 2,5 Gbps, con prezzo e consumo calcolato, e da confrontare con OPNsense sul server. Requisiti e strade in [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md).

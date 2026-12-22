@@ -16,7 +16,7 @@ Prima di utenti e condivisioni TrueNAS si rivaluta l’hardware, ADR-050. PC-02/
 
 | Macchina | Ruolo | Scheda e processore | Memoria e stato | Dischi e stato |
 |---|---|---|---|---|
-| NET-04 | firewall OPNsense | i3 di settima generazione | 8 GB, fuori dal magazzino da redistribuire | SSD 120 GB; sistema installato il 16/01/2026, rete ancora da configurare |
+| NET-04 | firewall OPNsense | i3 di settima generazione, chipset Intel serie 100; modelli di processore e scheda da leggere | 8 GB, tipo da leggere: se DDR4, da valutare per gli 8 GB che mancano al NAS | SSD 120 GB; sistema installato il 16/01/2026, rete ancora da configurare |
 | `linux-desktop-A` | server Proxmox SRV-01, sempre acceso | ASRock H270M Pro4, i7-7700, rete Intel | ultimo censimento 16 GB DDR4, quattro Crucial da 4 GB; vecchio obiettivo 24 GB sospeso | Crucial P2 e P3 NVMe da 1 TB previsti in specchio; montaggio e Proxmox non confermati |
 | `PC-DESKTOP-A` | NAS di file TrueNAS | ASUS H170-PRO, i7-6700, sei porte SATA | sola RAM-03 da 8 GB in A2, primo boot 25.10.7 completato fino alla console; obiettivo 16 GB aperto | sistema sul Kingston, tre SSD estesi superati; lease DHCP e login web verificati nella rete temporanea; localizzazione salvata, posta e alert ricevuti, boot-pool ONLINE con contatori0; tank creato,1xMIRROR2wide, Online no errors e213.19GiB utilizzabili letti28/10 |
 | PC-03 | laboratorio e analisi, eventuale modello linguistico su CPU | ASUS Z97-P, CPU LGA1150 da identificare e confrontare | 16 GB DDR3 censiti; 32 GB è l'obiettivo dopo trasferimento di altri due moduli da 8 GB, non ancora confermato | PC-03 smembrato; Samsung 850 EVO M.2 SATA 250 GB ritrovato il 18/11 e candidato per Windows; Samsung HD502HJ500 GB previsto per prove |

@@ -639,7 +639,7 @@ Il proprietario ritiene già installata Windows Sandbox nativa sul Windows quoti
 
 Il proprietario conferma presenza e avvio della Sandbox nativa e richiede un punto complessivo su hardware, topologia, pendenze, skill e progettazione futura. Riscontro di avvio registrato come conferma dell’utente; configurazione e isolamento restano da provare. Il piano 04 aggrega lo stato corrente senza adottare nuovi prodotti: prima riallocazione hardware, poi NAS/recuperabilità, firewall/switch/AP e servizi per dipendenze. La conferma non autorizza installazioni, acquisti, configurazioni o riattivazione di precedenti mandati autonomi.
 
-## ADR-051, firewall fisico spento: NextDNS e Tailscale subito, router da pochi watt con le VLAN
+## ADR-051, firewall fisico spento; chi separa le VLAN è da decidere
 
 Data: 22/12/2026. Stato: accettata su delega del proprietario, che ha lasciato la scelta all'agente; da attuare.
 
@@ -650,3 +650,17 @@ Alternative considerate. Accensione a orario, scartata perché a firewall spento
 Decisione. PC firewall spento e destinato a laboratorio. NextDNS dentro Tailscale per i dispositivi personali, Seven come barriera verso Internet. La rete progettata resta quella registrata: switch XMG1915-10EP, due NWA130BE, stesse VLAN, zone e regole. Il proprietario conferma che comprerà lo switch. Cambia un solo apparato: al posto del PC, a separare le VLAN sarà un router dedicato da pochi watt, il cui modello si sceglie nello studio della rete.
 
 Conseguenze accettate. ADR-002 vale per il laboratorio e non per la casa; ADR-007, gli ingressi WireGuard di ADR-025 e ADR-037 e la parte Suricata di ADR-028 sono sospesi fino al secondo tempo. NextDNS vede i nomi richiesti, TV e IoT restano quasi senza filtro, le VLAN non si attivano senza il nuovo punto di controllo. Dettaglio nello [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md).
+
+### Correzione di ADR-051 del 22/12/2026: ritirato il router dedicato
+
+Il proprietario contesta il passaggio da firewall a router, scelto dall'agente. La parte sul router è ritirata. Resta valido che il PC firewall è spento, perché non gli è collegato nulla. La macchina che separerà le VLAN si decide nel quadro complessivo delle macchine sempre accese: il piano ne prevede due, firewall e server Proxmox, più il NAS a orario. Le due TX201 sono destinate dal proprietario a un PC fisso. NextDNS e Tailscale restano studiati e si attivano nella fase di rete, non ora.
+
+## ADR-052, firewall oltre 1 Gbps e vault di progetto
+
+Data: 2026-12-22. Stato: accettata per il requisito, aperta per il modello.
+
+Contesto. La linea arriva a 2,5 Gbps in ricezione e il proprietario vuole usarla oltre 1 Gbps. Switch e firewall sono ancora da comprare.
+
+Decisione. Il firewall deve avere ingresso e uscita a 2,5 Gbps. UniFi Cloud Gateway Ultra e MikroTik hEX S sono esclusi per la velocità, UniFi Cloud Gateway Max per il prezzo. Il progetto adotta il pacchetto `vault-di-progetto`, prima rimandato, e toglie dalla documentazione i sette file rimasti vuoti dalla conversione. La versione impaginata della rete si genera nel livello privato, perché i valori del design system non entrano nel repository pubblico.
+
+Conseguenze. Restano da confrontare OPNsense sul PC esistente, OPNsense sul server e un mini PC a basso consumo. Il documento di partenza per la rete diventa `docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md`.

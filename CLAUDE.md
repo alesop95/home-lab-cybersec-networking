@@ -100,6 +100,7 @@ tools/docx-to-md.py           archiviato: ha prodotto l'albero, non va eseguito 
 tools/annotations.json        storico: banner della generazione, ora testo dentro i file
 tools/redactions.json         sostituzioni della prima stesura (privato, non versionato)
 tools/chiudi-sessione.ps1     chiusura: controlli, commit, push, impronta di ripresa (anche .sh)
+tools/vault-progetto.py       vault Obsidian in _vault/, soli collegamenti
 tools/verifica-ripresa.py     confronta l'impronta di chiusura con lo stato di git; skill riprendi
 tools/verifica-schede.py      schede di contesto superate rispetto all'ancora; skill sync-context
 tools/lint-doc-references.py  riferimenti a file inesistenti nei documenti vivi

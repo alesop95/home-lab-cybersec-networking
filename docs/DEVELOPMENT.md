@@ -29,6 +29,8 @@ Dentro ogni cartella, il `README.md` è l'indice generato che elenca e collega i
 
 ## I percorsi di lettura consigliati
 
+Per la rete nel suo insieme si parte da [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md). Per navigare i documenti con il grafo si apre in Obsidian la cartella `_vault/`, che si crea con `python tools/vault-progetto.py crea --ignora --rete` e non copia nessun file.
+
 Per capire perché il firewall è dove è, si legge `02-ftth-fastweb/05-prima-del-design-della-rete-privata/` e poi `02-ftth-fastweb/07-tbc-new-i-parametri-di-accesso-wan-su-ont/`, in quest'ordine: il primo pone il problema, il secondo lo chiude con i parametri di livello 2 e 3 che servirebbero e con la ragione per cui in questa topologia non servono.
 
 Per il firewall come apparato, `03-spunti-di-sviluppo/10-firewall-before-the-switch/` copre il confronto con le alternative, i requisiti hardware reali contrapposti a quelli dichiarati, la macchina scelta, l'installazione passo per passo e la stima del consumo elettrico. Il verbale fotografico della sessione di installazione, che è la prova di ciò che è stato realmente fatto e non solo pianificato, sta in `verbale-installazione-opnsense.md`.
