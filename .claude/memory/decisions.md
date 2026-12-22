@@ -638,3 +638,15 @@ Il proprietario ritiene già installata Windows Sandbox nativa sul Windows quoti
 ### Raccordo di ADR-050 e conferma Windows Sandbox,18/11/2026
 
 Il proprietario conferma presenza e avvio della Sandbox nativa e richiede un punto complessivo su hardware, topologia, pendenze, skill e progettazione futura. Riscontro di avvio registrato come conferma dell’utente; configurazione e isolamento restano da provare. Il piano 04 aggrega lo stato corrente senza adottare nuovi prodotti: prima riallocazione hardware, poi NAS/recuperabilità, firewall/switch/AP e servizi per dipendenze. La conferma non autorizza installazioni, acquisti, configurazioni o riattivazione di precedenti mandati autonomi.
+
+## ADR-051, firewall fisico spento: NextDNS e Tailscale subito, router da pochi watt con le VLAN
+
+Data: 22/12/2026. Stato: accettata su delega del proprietario, che ha lasciato la scelta all'agente; da attuare.
+
+Contesto. Il PC con OPNsense acceso in continuo costerebbe 81-89 euro l'anno con il motore delle bollette, su 38 W stimati. Il proprietario conferma che non gli è collegato nulla e che lo switch è ancora da comprare, quindi oggi quella spesa non proteggerebbe niente.
+
+Alternative considerate. Accensione a orario, scartata perché a firewall spento cade la rete che gli sta dietro. OPNsense su macchina cloud gratuita, scartata perché serve comunque un router in casa e per banda e continuità. Cloudflare Zero Trust come filtro principale, scartata perché il suo client e Tailscale non possono essere attivi insieme su Android e iOS. Routing sullo switch, scartato perché la scheda tecnica non elenca filtri per indirizzo IP.
+
+Decisione. PC firewall spento e destinato a laboratorio. NextDNS dentro Tailscale per i dispositivi personali, Seven come barriera verso Internet. La rete progettata resta quella registrata: switch XMG1915-10EP, due NWA130BE, stesse VLAN, zone e regole. Il proprietario conferma che comprerà lo switch. Cambia un solo apparato: al posto del PC, a separare le VLAN sarà un router dedicato da pochi watt, il cui modello si sceglie nello studio della rete.
+
+Conseguenze accettate. ADR-002 vale per il laboratorio e non per la casa; ADR-007, gli ingressi WireGuard di ADR-025 e ADR-037 e la parte Suricata di ADR-028 sono sospesi fino al secondo tempo. NextDNS vede i nomi richiesti, TV e IoT restano quasi senza filtro, le VLAN non si attivano senza il nuovo punto di controllo. Dettaglio nello [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md).

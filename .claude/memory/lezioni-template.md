@@ -101,3 +101,19 @@ La consegna aveva inoltre usato allinea-dal-template.py --applica in modo puntua
 Rimedio applicato al caso: conservati i rapporti originali di applicazione e verifica, ricostruita la corsa mancante copiandoli senza cambiarne gli esiti e verificando le impronte dei12 file; registrazione corrente attraverso allinea-tutti limitato al progetto; anteprima chiudi-allineamento prima della proposta manuale. Nessuna cancellazione del presidio locale e nessun commit eseguito dall'agente.
 
 Da recepire nel template: il preflight deve esercitare anche verifica-milestone prima del verde, conservando la seconda verifica dopo la conferma umana; il percorso di applicazione puntuale deve chiarire e garantire come venga registrata la relativa consegna per chiudi-allineamento. La regressione deve verificare esito nonzero e stage/HEAD invariati con consegna attiva, e l'anteprima deve includere tutti i file del rapporto applicato lasciando fuori il lavoro applicativo. Registrazione e prova non equivalgono ad attuazione: la correzione del preflight è ancora aperta, non segnare la lezione recepita prima di averla applicata e verificata.
+
+## L-014 - 2026-12-22 - Una ripresa che salta passi deve dirlo
+
+Il 22/12/2026 una sessione ha eseguito la skill riprendi senza il controllo delle schede, senza quello delle fonti a monte e senza leggere la cronologia del file di ripresa, e il recap non lo diceva: il proprietario se n'è accorto dai pezzi mancanti. La procedura è un testo lungo e niente ne verifica i passi. Proposta: un solo comando che esegue tutti i controlli di ripresa e stampa un esito per ciascuno, compresi quelli saltati e il design system del progetto, da riportare nel recap.
+
+## L-015 - 2026-12-22 - La rimappatura delle ancore deve scendere nelle sottocartelle
+
+Dopo la riscrittura della storia di dicembre 2026 le ancore delle schede sono state riportate sui commit nuovi in context/, ma non in context/diagrams/ né nella tabella di memory/index.md. Due schede puntavano a un commit inesistente e chiudi si fermava due settimane dopo, su un lavoro che non c'entrava. La rimappatura va fatta su tutti i file che citano un hash e verificata con verifica-schede.py nello stesso giro.
+
+## L-016 - 2026-12-22 - AGENTS.md del template ferma chiudi nei progetti senza instradamento
+
+Il modello AGENTS.md nomina .claude/instradamento-modelli.json, che è facoltativo. Nei progetti che non lo hanno lint-doc-references.py lo segnala come riferimento da correggere e chiudi si ferma. Qui è stato aggiunto il marcatore ref-assente alla riga, registrato in allineamento-risolti.json: va messo nel modello, così la variante locale sparisce.
+
+## L-017 - 2026-12-22 - Il marcatore di consegna resta attivo dopo il commit se un file consegnato viene ritoccato
+
+Il 22/12/2026 la passata era già committata per intero, ma il marcatore allineamento-in-sospeso.json in .git elenca i file per nome: una modifica successiva e legittima ad AGENTS.md lo ha fatto sembrare ancora in attesa e verifica-milestone fermava chiudi. Proposta: registrare l'impronta di ogni file consegnato e considerare conclusa la voce quando HEAD contiene quel contenuto. Inoltre chiudi -SoloControlli dovrebbe eseguire anche verifica-milestone, perché dice «Controlli verdi» su un albero che poi rifiuta (stesso buco di L-013).

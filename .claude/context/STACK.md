@@ -37,6 +37,19 @@ Gli strumenti in esercizio sono controlli o correttori: nessuno genera documenta
 | `tools/fix-accents.py` | con `fix-missing-accents.py` e `fix-dashes.py` attua le convenzioni tipografiche; in `chiudi` gira in sola verifica |
 | `tools/verifica-schede.py` | segnala le schede di contesto superate rispetto alla loro ancora, e i `covers-paths` che non puntano a niente |
 | `tools/source-register.py` | aggiorna e con `--check` verifica il blocco derivato di `SOURCES.md` che censisce i riferimenti pubblici citati nei documenti; non tocca le voci curate e non accede alla rete |
+| `tools/guardia-pubblicazione.py` | ferma il commit se una cartella privata o un documento impaginato risulta tracciato |
+| `tools/Test-Allineamento.py` | segnala le affermazioni che invecchiano, dichiarate in `data/scadenze.json`; avvisa e non blocca |
+| `tools/lint-didattica.py` | con `indice-refactor.py` e `proponi-covers-paths.py` mantiene racconto e schede didattiche |
+| `tools/verifica-ripresa.py` | confronta lo stato di git con quello registrato alla chiusura; `verifica-milestone.py` controlla che cosa entra nel commit |
+| `tools/lint-doc-references.py` | riferimenti a file inesistenti; `lint-md-tables.py` controlla le tabelle e `check-eol.py` i fine riga |
+| `tools/misura-istruzioni.py` | carico delle istruzioni sempre attive |
+| `tools/lint-prosa.py` | segni del testo generato; `lint-ui.py` fa lo stesso per le interfacce, `test-tipografia.py` prova la catena tipografica |
+| `tools/sync-codex-skills.py` | adattatori delle skill per Codex |
+| `tools/raccolta-dispositivo.ps1` | con `raccolta-dispositivo.sh` legge un PC; `scheda-da-raccolta.py` ne ricava la scheda anonimizzata |
+| `tools/dimensiona-backup.py` | stima spazio e tempi di un backup da uno scenario; prove in `test_dimensiona_backup.py` |
+| `tools/latest-screenshot.ps1` | trova lo screenshot più recente |
+| `tools/test-documenti-personali.py` | prova la regola sui documenti personali |
+| `tools/chiudi-sessione.sh` | versione Bash della chiusura |
 
 Accanto a questi vivono lo strumento archiviato e i file privati che alimentano il guard-rail.
 

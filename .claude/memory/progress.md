@@ -2130,3 +2130,47 @@ Il proprietario esce dall'agente e lancia `_notes/chiusura-2026-11-18/Chiudi-Hom
 File: `.claude/memory/lezioni-template.md`, `.claude/memory/index.md`, `.claude/memory/progress.md`, `.claude/context/current-work.md`, `.claude/allineamento-template.json`; registri privati della corsa nel template e consegna privata; `_notes/RESUME-PROMPT.md`, `_notes/COMMIT-MSG.txt` e `_notes/chiusura-2026-11-18/`. Nessun cambio allo stato hardware o ai documenti audio. Prova e snapshot conclusivi da rileggere dopo questa scrittura.
 
 Verifica della correzione 2026-11-18T14:36:51+01:00: anteprima del wrapper13 file della passata e22 lasciati fuori, presidio della milestone ancora attivo e bloccante sul commit misto (uscita1 attesa); albero documentale, fonti, tabelle, SoloControlli completo e diff senza errori. HEAD e stage invariati; log in `_notes/chiusura-2026-11-18/verifica-correzione/`. Il verde di SoloControlli non chiude la passata: serve la sequenza manuale a due fasi. Da questa consegna l’agente non modifica più i file prima dell’esecuzione del proprietario.
+
+## 2026-12-22, ripresa e studio delle alternative cloud al firewall fisico (2026-12-22T14:22:21+01:00)
+
+Ripresa verificata su main, HEAD 36155fb. L'impronta registrata il 18/11 non descrive più il presente: la storia è stata riscritta con la sanatura del 7-9 dicembre e l'albero contiene la passata del template 524d5a8, che si chiude dal template. I commit dal 23/11 al 22/12 sono allineamenti di strumenti, la sanatura con le ancore rimappate e uno script Proxmox che legge il percorso del token da configurazione privata; nessuno di quei giorni ha una voce propria in questo registro.
+
+Su richiesta del proprietario, studio di ciò che nel cloud può sostituire OPNsense sul PC dedicato. Costo calcolato con il motore privato delle bollette, prove interne superate: a 38 W stimati e non misurati, 332,9 kWh e 89,21 euro l'anno alle condizioni attuali, 80,90 con contratto da residente. Spento dalle 0 alle 7: 63,94. Un router da 5 W: 11,74. Corretta così la vecchia stima di circa 3 euro al mese, che contava il solo prezzo all'ingrosso; la scheda storica non è stata riscritta.
+
+Esito: i servizi gratuiti letti coprono filtro DNS, filtro dei dispositivi personali e accesso remoto, non la separazione fra VLAN. Proposta in due tempi, non adottata: nessun ADR nuovo, ADR-002, 007, 025, 028 e 037 restano validi fino alla scelta. Nessuna installazione, account, acquisto o prova fisica.
+
+**Didattica:** nessuna, perché è una proposta e non una scelta adottata; la voce si scrive con la decisione.
+
+**Template:** nessuna.
+
+File: `docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md`, indice dello studio, `SOURCES.md` S297-S308, `docs/pendenze-aperte.md`, `.claude/memory/index.md`, `.claude/context/current-work.md`; privati `_notes/punti-fermi.md`, `_notes/RESUME-PROMPT.md` e lo script di calcolo in `_notes/misure-strumenti/`.
+
+## 2026-12-22 (2), firewall fisico spento, gate eseguito e chiudi riparato (2026-12-22T14:32:40+01:00)
+
+Il proprietario conferma che al firewall non è collegato nulla, che lo switch è da comprare, e delega la scelta. Adottata ADR-051. Corretta la proposta della voce precedente: client Cloudflare e Tailscale non possono essere attivi insieme su Android e iOS, quindi il filtro passa da NextDNS dentro Tailscale. Fonti S309-S311. Niente ancora configurato.
+
+Ripresa incompleta riconosciuta. Alla prima esecuzione non erano stati fatti il controllo delle schede, quello delle fonti a monte e la lettura intera del file di ripresa, e il recap non lo dichiarava. Eseguiti ora: 20 schede, 18 superate rispetto all'ancora prima di questo giro; nessuna fonte a monte sorvegliata. Il recap precedente diceva inoltre che i commit dal 23/11 non hanno voci: lo strumento conta 10 giorni in tutta la storia, di cui 7 e 9 dicembre in quel periodo; gli altri sono allineamenti.
+
+Perché chiudi si fermava: due ancore in `context/diagrams/` puntavano al commit `ee63b19`, sparito con la riscrittura della storia, e `AGENTS.md` nomina un file facoltativo assente. Ancore riportate su `4290b75`, lo stesso equivalente usato per le altre schede, che restano da rivedere nel contenuto. Marcatore aggiunto ad `AGENTS.md` e variante registrata in `allineamento-risolti.json`.
+
+Terzo blocco, che i controlli verdi non mostrano (L-013): `_notes/COMMIT-SCOPE.json` del 3 dicembre, perimetro del commit 661abf8 già concluso, faceva fallire `verifica-milestone`. Rinominato e conservato in `_notes/`.
+
+Quarto blocco: il marcatore della passata del template in `.git` restava attivo per la modifica ad `AGENTS.md`, benché la consegna fosse già tutta in c5755f1. Verificato voce per voce e spostato in `_notes/`.
+
+Gate dei pacchetti: settori confermati dal proprietario, tornata registrata; 7 adottati compreso anonymization, 35 rifiutati, 4 rimandati, tre voci in attesa della sua risposta, gli altri settori esclusi. Design system dichiarato in `.claude/craft-stile.json`: `privato-tecnico-sobrio`, assegnato dall'identità git del progetto.
+
+**Didattica:** voce 13 del racconto e scheda `refactor-13-costo-e-funzione-del-firewall.md`.
+
+**Template:** L-014, L-015, L-016, L-017.
+
+## 2026-12-22 (3), pacchetti installati e verifica della ripresa (2026-12-22T14:58:31+01:00)
+
+Il proprietario conferma che comprerà lo switch e che la rete resta quella registrata: tolta da ADR-051 e dai documenti l'alternativa della macchina virtuale. Resta da scegliere il modello del router.
+
+Installati `guardia-pubblicazione`, `alignment` e i sedici `comandi-ragionamento`. Corretto un rifiuto sbagliato: `documentazione-didattica` era già pratica del progetto, aggiunti i suoi strumenti. I controlli propri stanno in `tools/controlli-progetto.txt`, che `chiudi` esegue; compresi `check-docs-tree` e `source-register`, prima affidati alla memoria. Aggiunti in STACK.md gli strumenti che non vi erano citati.
+
+Verifica della ripresa. Confronto fra bcd0edb, chiusura del 18/11, e c5755f1: nessuna differenza in `docs/` e `SOURCES.md`; nelle schede e nell'indice cambiano le ancore e una riga sulla bonifica della storia. I commit intermedi sono allineamenti del template, tranne 661abf8 e f9e8085 (ancore), 5d4630a (indice), c9215f3 (righe di codice ripristinate) e f979ee2 (gli script Proxmox leggono il percorso del token da configurazione privata). Le tre decisioni candidate trovate nella cronologia sono già coperte da piano 04, registro delle lezioni e P06. Restano 19 schede superate rispetto all'ancora, non rilette.
+
+**Didattica:** nessuna, installazione di strumenti e correzione di una formulazione.
+
+**Template:** nessuna.

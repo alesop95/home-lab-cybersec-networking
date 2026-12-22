@@ -1,0 +1,5 @@
+# Controlli propri del progetto, eseguiti da chiudi
+guardia-pubblicazione.py --autotest
+guardia-pubblicazione.py
+check-docs-tree.py
+source-register.py --check

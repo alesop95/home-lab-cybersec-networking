@@ -141,3 +141,11 @@ Contesto. L’utente richiede ISO27001/GDPR, aggiornamento OPNsense e un ponte C
 Com’era e perché era fragile. Il controllo degli adattatori restava verde senza AGENTS.md. Analogamente versione nominale, export e skill avrebbero potuto essere scambiati per patch, recupero e conformità.
 
 Il salto e perché è meglio. Il generatore ora verifica l’ingresso, la passata lo gestisce a monte e le prove esercitano il ponte mancante. ADR-048 associa rischi e prove al perimetro domestico reale;26.7.7 richiede anche il hotfix successivo. Dettaglio nella [scheda12](refactor-12-rischio-e-prove-di-recupero.md) e studi20/21. Propagazione globale e prove sui servizi restano passi distinti.
+
+## 13. Prima la funzione, poi la macchina
+
+Contesto. Il proprietario chiede di sostituire il PC OPNsense perché acceso in continuo costa troppo.
+
+Com'era e perché era fragile. Il costo era stimato con il solo prezzo all'ingrosso e la macchina era trattata come un blocco unico, da tenere o da togliere.
+
+Il salto e perché è meglio. ADR-051 assegna ogni funzione a chi può svolgerla e rimanda l'apparato locale a quando serviranno le VLAN. Dettaglio nella [scheda 13](refactor-13-costo-e-funzione-del-firewall.md).

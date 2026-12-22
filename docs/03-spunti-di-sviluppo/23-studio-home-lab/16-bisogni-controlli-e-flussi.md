@@ -88,3 +88,7 @@ ADR-046 e [studio18](18-nordvpn-account-condiviso-e-confini-domestici.md) distin
 ## MCU, host Linux e governo dei rischi
 
 ADR-047/048 e studi19/20/21: preferenza Wi-Fi sui nodi piccoli, SSID associati alle VLAN per ruolo, MCU IoT distinta dall’host Linux Hermes e inferenza remota. Consumo alla presa e disponibilità da misurare, nessun Pico audio contato come disponibile. ISO27001 come metodo proporzionato e applicabilità GDPR per trattamento reale; OPNsense alla Production mantenuta prima dell’attivazione, con hotfix verificato sulla macchina. Documentazione e fonti presenti, nessuna installazione o prova fisica attribuite allo studio.
+
+## Primo tempo senza firewall fisico
+
+ADR-051, 22/12/2026. Il PC OPNsense resta spento e le righe della matrice che lo usano descrivono il secondo tempo, non lo stato di casa. Fino ad allora il filtro dei nomi passa da NextDNS dentro Tailscale, l'accesso da fuori da Tailscale e la barriera verso Internet dal Seven. La separazione fra zone non è attiva. Percorso e prove nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).

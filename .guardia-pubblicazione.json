@@ -1,0 +1,12 @@
+{
+  "private": [
+    "_notes"
+  ],
+  "uscite": [
+    "site",
+    "_site",
+    "graphify-out",
+    ".cache"
+  ],
+  "soglia_html": 200000
+}

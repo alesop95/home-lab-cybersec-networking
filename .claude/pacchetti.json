@@ -1,6 +1,31 @@
 {
   "versione": 1,
   "pacchetti": {
+    "academic-researcher": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "academix": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "alignment": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "il progetto dipende da servizi, acquisti e apparati esterni",
+      "file": [
+        {
+          "origine": ".claude/templates/alignment/tools/Test-Allineamento.py",
+          "destinazione": "tools/Test-Allineamento.py"
+        },
+        {
+          "origine": ".claude/templates/alignment/rules/affermazioni-verificabili.md",
+          "destinazione": ".claude/rules/affermazioni-verificabili.md"
+        }
+      ]
+    },
     "anonymization": {
       "stato": "adottato",
       "data": "2026-11-04",
@@ -12,6 +37,577 @@
           97
         ]
       }
+    },
+    "anti-slop": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "già in uso",
+      "file": [
+        {
+          "origine": ".claude/templates/anti-slop/tools/lint-prosa.py",
+          "destinazione": "tools/lint-prosa.py"
+        },
+        {
+          "origine": ".claude/templates/anti-slop/tools/lint-ui.py",
+          "destinazione": "tools/lint-ui.py"
+        }
+      ]
+    },
+    "arxiv-cli": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "automation-starter": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun compito ricorrente senza sessione"
+    },
+    "book-bib-extract": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun corpus di libri o documenti voluminosi da ingerire"
+    },
+    "book-to-skill": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun corpus di libri o documenti voluminosi da ingerire"
+    },
+    "claude-code-handoff": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun bisogno emerso"
+    },
+    "comandi-ragionamento": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "richiesti dal proprietario",
+      "file": [
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/artefatto/SKILL.md",
+          "destinazione": ".claude/skills/artefatto/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/assumptions/SKILL.md",
+          "destinazione": ".claude/skills/assumptions/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/brief/SKILL.md",
+          "destinazione": ".claude/skills/brief/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/devil/SKILL.md",
+          "destinazione": ".claude/skills/devil/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/ghost/SKILL.md",
+          "destinazione": ".claude/skills/ghost/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/godmode/SKILL.md",
+          "destinazione": ".claude/skills/godmode/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/lockin/SKILL.md",
+          "destinazione": ".claude/skills/lockin/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/matrix/SKILL.md",
+          "destinazione": ".claude/skills/matrix/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/ooda/SKILL.md",
+          "destinazione": ".claude/skills/ooda/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/premortem/SKILL.md",
+          "destinazione": ".claude/skills/premortem/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/redteam/SKILL.md",
+          "destinazione": ".claude/skills/redteam/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/roast/SKILL.md",
+          "destinazione": ".claude/skills/roast/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/secondorder/SKILL.md",
+          "destinazione": ".claude/skills/secondorder/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/silent/SKILL.md",
+          "destinazione": ".claude/skills/silent/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/steal/SKILL.md",
+          "destinazione": ".claude/skills/steal/SKILL.md"
+        },
+        {
+          "origine": ".claude/templates/comandi-ragionamento/skills/steelman/SKILL.md",
+          "destinazione": ".claude/skills/steelman/SKILL.md"
+        }
+      ]
+    },
+    "community-sources": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "fonti di community rare, basta la skill fonti-non-recuperabili"
+    },
+    "craft-apps": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "già in uso come skill di sistema; stile dichiarato in .claude/craft-stile.json"
+    },
+    "cyber-lab": {
+      "stato": "rimandato",
+      "data": "2026-12-22",
+      "motivo": "quando ci sarà il nodo di laboratorio"
+    },
+    "diagrams": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun file .mmd: i diagrammi stanno nei Markdown"
+    },
+    "discord-mcp": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun agente residente"
+    },
+    "doc-ingest": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun corpus di libri o documenti voluminosi da ingerire"
+    },
+    "documentazione-didattica": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "corretto il rifiuto errato: pratica adottata con ADR-038",
+      "file": [
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/lint-didattica.py",
+          "destinazione": "tools/lint-didattica.py"
+        },
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/indice-refactor.py",
+          "destinazione": "tools/indice-refactor.py"
+        },
+        {
+          "origine": ".claude/templates/documentazione-didattica/tools/proponi-covers-paths.py",
+          "destinazione": "tools/proponi-covers-paths.py"
+        }
+      ]
+    },
+    "docx-to-docs": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "conversione iniziale conclusa, convertitore archiviato con ADR-010"
+    },
+    "feynman": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "fix-typography": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "già in uso",
+      "file": [
+        {
+          "origine": ".claude/templates/fix-typography/tools/fix-accents.py",
+          "destinazione": "tools/fix-accents.py"
+        },
+        {
+          "origine": ".claude/templates/fix-typography/tools/fix-missing-accents.py",
+          "destinazione": "tools/fix-missing-accents.py"
+        },
+        {
+          "origine": ".claude/templates/fix-typography/tools/fix-dashes.py",
+          "destinazione": "tools/fix-dashes.py"
+        },
+        {
+          "origine": ".claude/templates/fix-typography/tools/test-tipografia.py",
+          "destinazione": "tools/test-tipografia.py"
+        }
+      ]
+    },
+    "gancio-globale": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "riguarda la configurazione della macchina, non questo progetto"
+    },
+    "grc-skills": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "già in uso: skill iso27001 e gdpr-compliance adottate con ADR-048"
+    },
+    "grobid": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "guardia-pubblicazione": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "repository pubblico con materiale privato in _notes",
+      "file": [
+        {
+          "origine": ".claude/templates/guardia-pubblicazione/tools/guardia-pubblicazione.py",
+          "destinazione": "tools/guardia-pubblicazione.py"
+        }
+      ]
+    },
+    "hooks-starter": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto dagli hook di memoria-sessione.py in settings.json"
+    },
+    "humanizer": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto da anti-slop"
+    },
+    "knowledge-wiki": {
+      "stato": "rimandato",
+      "data": "2026-12-22",
+      "motivo": "alla tappa brain del piano, P24"
+    },
+    "latex": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun file .tex"
+    },
+    "md-unwrap": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "già in uso",
+      "file": [
+        {
+          "origine": ".claude/templates/md-unwrap/tools/md-unwrap.py",
+          "destinazione": "tools/md-unwrap.py"
+        }
+      ]
+    },
+    "memoria-di-progetto": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto da memoria-sessione.py drift"
+    },
+    "micro-passi": {
+      "stato": "adottato",
+      "data": "2026-12-22",
+      "motivo": "direttiva del proprietario del 16/10/2026: al banco un passo per messaggio"
+    },
+    "notebooklm-bridge": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessun corpus di libri o documenti voluminosi da ingerire"
+    },
+    "openalex": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "operations-log": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto dal registro del montaggio e dal work-log"
+    },
+    "paperqa2": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "readme-sync": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "README breve; indice e collegamenti già controllati da check-docs-tree.py"
+    },
+    "refchecker-mcp": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "roadmap": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto dal piano 04 e da context/roadmap.md"
+    },
+    "security-audit": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "poco codice proprio, basta la revisione ordinaria"
+    },
+    "semantic-scholar-mcp": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
+    },
+    "stack-profiles": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessuno degli stack coperti"
+    },
+    "subagent-template": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "code-reviewer e security-auditor già presenti, gli altri non servono"
+    },
+    "timeline-progetto": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto da work-log e registro del montaggio"
+    },
+    "vault-di-progetto": {
+      "stato": "rimandato",
+      "data": "2026-12-22",
+      "motivo": "alla tappa brain del piano, P24"
+    },
+    "veeam-linux": {
+      "stato": "rimandato",
+      "data": "2026-12-22",
+      "motivo": "quando esisterà il server Linux da ripristinare"
+    },
+    "verifica-link": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "già coperto da source-register.py"
+    },
+    "vps-baseline": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "nessuna macchina noleggiata; lo studio 22 la scarta"
+    },
+    "zotero-mcp": {
+      "stato": "rifiutato",
+      "data": "2026-12-22",
+      "motivo": "il progetto non fa ricerca accademica"
     }
-  }
+  },
+  "tornate": [
+    {
+      "data": "2026-12-22",
+      "catalogo": [
+        "academic-researcher",
+        "academix",
+        "agent-catalog",
+        "agenti-terminale",
+        "alignment",
+        "anatomy",
+        "andrej-karpathy-skills",
+        "anki-mcp",
+        "anonymization",
+        "anti-slop",
+        "arxiv-cli",
+        "automation-starter",
+        "blender-skills",
+        "book-bib-extract",
+        "book-to-skill",
+        "caveman",
+        "ccusage",
+        "claude-code-handoff",
+        "claude-code-router",
+        "claude-mem",
+        "claude-seo",
+        "code-context",
+        "code-simplifier",
+        "codebase-learning",
+        "codebase-memory-mcp",
+        "comandi-ragionamento",
+        "community-sources",
+        "context-mode",
+        "context7",
+        "craft-apps",
+        "cyber-lab",
+        "deepwiki-mcp",
+        "deepwiki-skill",
+        "dev-skills",
+        "diagram-design",
+        "diagrams",
+        "discord-mcp",
+        "doc-ingest",
+        "documentazione-didattica",
+        "docx-to-docs",
+        "drawio-skill",
+        "feynman",
+        "figma-mcp",
+        "fix-typography",
+        "gancio-globale",
+        "github-mcp",
+        "graphify",
+        "grc-skills",
+        "grobid",
+        "guardia-pubblicazione",
+        "hallmark",
+        "headroom",
+        "hermes-agent",
+        "hooks-starter",
+        "humanizer",
+        "impeccable",
+        "instradamento-modelli",
+        "knowledge-mcp",
+        "knowledge-wiki",
+        "latex",
+        "lavoro-a-lotti",
+        "learning-agent",
+        "linear-mcp",
+        "llm-local",
+        "matt-pocock-skills",
+        "md-unwrap",
+        "memoria-di-progetto",
+        "micro-passi",
+        "mods-claude-code",
+        "multiclaude",
+        "nimbalyst",
+        "notebooklm-bridge",
+        "openalex",
+        "operations-log",
+        "paperqa2",
+        "pipeline-app",
+        "playwright-mcp",
+        "ponytail",
+        "psmux",
+        "rea",
+        "readme-sync",
+        "refchecker-mcp",
+        "repomix",
+        "roadmap",
+        "rtk",
+        "scientific-skills",
+        "security-audit",
+        "semantic-scholar-mcp",
+        "sentry-mcp",
+        "serena",
+        "stack-profiles",
+        "stratega-impresa",
+        "subagent-template",
+        "superpowers",
+        "taste-skill",
+        "timeline-progetto",
+        "tmux-claude-hatch",
+        "vault-di-progetto",
+        "veeam-linux",
+        "vercel-mcp",
+        "verifica-link",
+        "voicestudio",
+        "voicestudio-mcp",
+        "voltagent-subagents",
+        "vps-baseline",
+        "wshobson-agents",
+        "zotero-mcp"
+      ]
+    },
+    {
+      "data": "2026-12-22",
+      "catalogo": [
+        "academic-researcher",
+        "academix",
+        "agent-catalog",
+        "agenti-terminale",
+        "alignment",
+        "anatomy",
+        "andrej-karpathy-skills",
+        "anki-mcp",
+        "anonymization",
+        "anti-slop",
+        "arxiv-cli",
+        "automation-starter",
+        "blender-skills",
+        "book-bib-extract",
+        "book-to-skill",
+        "caveman",
+        "ccusage",
+        "claude-code-handoff",
+        "claude-code-router",
+        "claude-mem",
+        "claude-seo",
+        "code-context",
+        "code-simplifier",
+        "codebase-learning",
+        "codebase-memory-mcp",
+        "comandi-ragionamento",
+        "community-sources",
+        "context-mode",
+        "context7",
+        "craft-apps",
+        "cyber-lab",
+        "deepwiki-mcp",
+        "deepwiki-skill",
+        "dev-skills",
+        "diagram-design",
+        "diagrams",
+        "discord-mcp",
+        "doc-ingest",
+        "documentazione-didattica",
+        "docx-to-docs",
+        "drawio-skill",
+        "feynman",
+        "figma-mcp",
+        "fix-typography",
+        "gancio-globale",
+        "github-mcp",
+        "graphify",
+        "grc-skills",
+        "grobid",
+        "guardia-pubblicazione",
+        "hallmark",
+        "headroom",
+        "hermes-agent",
+        "hooks-starter",
+        "humanizer",
+        "impeccable",
+        "instradamento-modelli",
+        "knowledge-mcp",
+        "knowledge-wiki",
+        "latex",
+        "lavoro-a-lotti",
+        "learning-agent",
+        "linear-mcp",
+        "llm-local",
+        "matt-pocock-skills",
+        "md-unwrap",
+        "memoria-di-progetto",
+        "micro-passi",
+        "mods-claude-code",
+        "multiclaude",
+        "nimbalyst",
+        "notebooklm-bridge",
+        "openalex",
+        "operations-log",
+        "paperqa2",
+        "pipeline-app",
+        "playwright-mcp",
+        "ponytail",
+        "psmux",
+        "rea",
+        "readme-sync",
+        "refchecker-mcp",
+        "repomix",
+        "roadmap",
+        "rtk",
+        "scientific-skills",
+        "security-audit",
+        "semantic-scholar-mcp",
+        "sentry-mcp",
+        "serena",
+        "stack-profiles",
+        "stratega-impresa",
+        "subagent-template",
+        "superpowers",
+        "taste-skill",
+        "timeline-progetto",
+        "tmux-claude-hatch",
+        "vault-di-progetto",
+        "veeam-linux",
+        "vercel-mcp",
+        "verifica-link",
+        "voicestudio",
+        "voicestudio-mcp",
+        "voltagent-subagents",
+        "vps-baseline",
+        "wshobson-agents",
+        "zotero-mcp"
+      ]
+    }
+  ]
 }

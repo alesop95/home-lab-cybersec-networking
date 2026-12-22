@@ -65,3 +65,4 @@ tools/redactions.json
 # Dati pubblici degli strumenti tipografici, copiati dal template.
 !/tools/accents-exclude.txt
 !/tools/dashes-exclude.txt
+!/tools/controlli-progetto.txt

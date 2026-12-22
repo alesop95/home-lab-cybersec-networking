@@ -5,6 +5,12 @@
     "motivo": "Variante locale preesistente documentata nel CLAUDE del progetto: conservati perimetro, convenzione scripts, eccezioni del dominio e cronaca; il contratto non impone identita byte per byte. La firma non attesta equivalenza di tutte le categorie del riconoscitore.",
     "il": "2026-11-05"
   },
+  "AGENTS.md": {
+    "testa": "f1c303e99aa8aaf9241a6840bd97ae89eabf474f",
+    "locale_sha256_lf": "760408fa81c7484015aaea86c705bb098f37724eb43791e29d85cf28e87598e6",
+    "motivo": "Solo un marcatore ref-assente sulla riga che nomina un file facoltativo, qui assente. Lezione consegnata al template.",
+    "il": "2026-12-22"
+  },
   "tools/Test-Anonymization.py": {
     "testa": "85b48e15970a01b006dfd63621e89da55d5c29b3",
     "il": "2026-12-22",

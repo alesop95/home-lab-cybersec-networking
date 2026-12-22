@@ -10,6 +10,10 @@ last-verified-commit: 4290b75
 
 # Lavoro corrente
 
+## Punto del 22/12/2026
+
+HEAD c5755f1 su main, passata del template 524d5a8 già committata. ADR-051: firewall fisico spento, NextDNS dentro Tailscale come primo tempo, rete e VLAN come già progettate, con un router dedicato da pochi watt al posto del PC; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: configurazione del primo tempo, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
+
 ## Correzione della consegna,18/11/2026
 
 Main752c5cc, stato di preparazione 2026-11-18T14:35:27+01:00; chiusura effettiva ancora manuale.

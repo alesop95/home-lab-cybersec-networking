@@ -2,6 +2,10 @@
 
 > Da leggere per primo a inizio sessione. Fotografa lo stato del progetto al commit di riferimento e mappa ogni scheda al suo stato di verifica. È la fonte di verità su cosa è fatto, non la lettura affrettata dei documenti tecnici, che descrivono in larga parte ciò che si intende costruire.
 
+## Punto del 22/12/2026
+
+HEAD c5755f1 su main, passata del template 524d5a8 già committata. ADR-051: firewall fisico spento, NextDNS dentro Tailscale come primo tempo, rete e VLAN come già progettate, con un router dedicato da pochi watt al posto del PC; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: configurazione del primo tempo, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
+
 ## Correzione della consegna,18/11/2026
 
 Main752c5cc, stato di preparazione 2026-11-18T14:35:27+01:00; chiusura effettiva ancora manuale.
@@ -74,14 +78,14 @@ Il vincolo operativo della linea concreta è che l'assistenza ha escluso il coll
 
 | Scheda | last-verified | Stato |
 |---|---|---|
-| `context/STACK.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/design-and-security.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/deployment.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/dev-testing.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/current-work.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/roadmap.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/diagrams/topologia-di-rete.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
-| `context/diagrams/monitoraggio-open-source.md` | ee63b19 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/STACK.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/design-and-security.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/deployment.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/dev-testing.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/current-work.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/roadmap.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/diagrams/topologia-di-rete.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
+| `context/diagrams/monitoraggio-open-source.md` | 4290b75 | aggiornata il 9/10/2026 con foto, matrice e decisioni |
 
 Le schede sono state scritte il 24/08/2026 e rilette il 25/08/2026 contro il commit indicato, che è quello in cui la documentazione ha assunto la forma attuale. Da qui in avanti la skill di sincronizzazione le segnalerà come da riverificare appena HEAD si muove, ed è il comportamento voluto: una scheda vale finché qualcuno l'ha confrontata con lo stato reale.
 

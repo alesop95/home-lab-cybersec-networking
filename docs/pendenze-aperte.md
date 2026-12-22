@@ -263,3 +263,19 @@ Adattatore M.2 SATA2280 verso SATA da2,5pollici probabilmente non posseduto seco
 ## Dati del Samsung meccanico Windows,18/11/2026
 
 Ruolo chiarito dal proprietario: mantenere l’HDD di PC-07 nel Windows per il materiale dei corsi di cybersecurity, da aprire soltanto in ambiente Windows 11 sandboxato. Il precedente trasferimento di G: per liberare l’HDD non è più richiesto dal piano corrente; il BX500 si libera migrando il solo C:. Restano salute HDD/850 EVO, collegamento dell’850 EVO, avvio indipendente, copia di protezione dei corsi e verifica dell’ambiente isolato. Il proprietario conferma presenza e avvio di Windows Sandbox nativa sul PC quotidiano: verifica base chiusa su sua dichiarazione. Restano configurazione di file/rete, modalità di apertura dei corsi e isolamento da collaudare; il report resta privo dello stato delle funzionalità opzionali. La [scheda14](03-spunti-di-sviluppo/02-storage-di-rete-nas/14-dischi-windows-dati-e-fonti-hardware.md) conserva ragioni e limiti. Nessun file dei corsi aperto o eseguito.
+
+## Sostituzione del firewall fisico, 22/12/2026
+
+Decisa con ADR-051, da attuare. Primo tempo: account NextDNS e Tailscale, configurazione e prove secondo lo [studio 22](03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Secondo tempo: rete come progettata, con acquisto di switch e access point e scelta del modello di router da pochi watt.
+
+## Pacchetti del template, 22/12/2026
+
+Chiusa. Installati anche `guardia-pubblicazione`, `alignment`, `comandi-ragionamento` e gli strumenti di `documentazione-didattica`. `veeam-linux`, `cyber-lab`, `knowledge-wiki` e `vault-di-progetto` restano legati alle tappe del piano che li useranno.
+
+## Schede madri di scorta da identificare, consegna del 23/11/2026
+
+Aperta. Il proprietario ha dichiarato due schede madri di scorta, raffigurate in `screenshot_49.png` e `screenshot_50.png`. Immagini non ancora lette: modello, socket, stato e possibili doppioni con l'inventario restano da verificare prima di qualsiasi assegnazione.
+
+## Revisione retroattiva del codice, consegna del 22/12/2026
+
+Aperta. La consegna `9769b83d` chiede di revisionare a lotti il codice scritto prima della regola `revisione-del-codice.md`. Non ancora presa in carico: mancano tre plugin su questo account e l'elenco delle aree.

@@ -56,3 +56,7 @@ Il numero di AP è deciso il 07/10/2026: due, alimentati dallo switch XMG1915-10
 6. Spegnere o restringere la Wi-Fi del Seven solo dopo il collaudo degli AP.
 
 La guida operativa completa è [qui](05-guida-configurazione-opnsense-in-casa.md).
+
+## Prima di comprare lo switch, 22/12/2026
+
+Switch 10EP e due access point restano la scelta e si comprano. Con ADR-051 si aggiunge un router dedicato da pochi watt, che separa le VLAN al posto del PC OPNsense. Candidato letto finora: MikroTik hEX S 2025; modello e prezzo italiano da verificare prima dell'ordine. Dettaglio nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).

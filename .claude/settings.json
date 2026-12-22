@@ -41,6 +41,11 @@
             "type": "command",
             "command": "if python3 -c '' >/dev/null 2>&1; then PY=python3; else PY=python; fi; \"$PY\" \"$CLAUDE_PROJECT_DIR/.claude/templates/tools/memoria-sessione.py\" hook --livello progetto || true",
             "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "if python3 -c '' >/dev/null 2>&1; then PY=python3; else PY=python; fi; \"$PY\" \"$CLAUDE_PROJECT_DIR/tools/Test-Allineamento.py\" --silenzioso --hook || true",
+            "timeout": 20
           }
         ]
       }

@@ -1,0 +1,61 @@
+{
+  "_commento": "Affermazioni che invecchiano. File pubblico: date e riferimenti, mai valori reali, importi contrattuali o nomi.",
+  "revisione": 1,
+  "aggiornato": "2026-12-22",
+  "percorsi": {
+    "schede": ".claude/context",
+    "stack": ".claude/context/STACK.md",
+    "decisioni": ".claude/memory/decisions.md",
+    "script": "tools",
+    "estensioni_script": [
+      ".ps1",
+      ".py",
+      ".sh"
+    ],
+    "campi_firma": [
+      "last-verified-commit",
+      "last-verified",
+      "generated-from-commit"
+    ],
+    "registro_voci": null,
+    "richiami_cifre": [
+      2,
+      3
+    ],
+    "marcatori_fallimento": null
+  },
+  "scadenze": [],
+  "freschezza": [],
+  "asserzioni_umane": [
+    {
+      "id": "PIANI-GRATUITI",
+      "afferma": "NextDNS e Tailscale coprono la casa con i piani gratuiti",
+      "stato": "limiti letti sulle pagine ufficiali il 22/12/2026",
+      "verificata_il": "2026-12-22",
+      "validita_giorni": 90,
+      "domanda": "I limiti dei piani gratuiti di NextDNS e Tailscale sono ancora quelli dello studio 22?",
+      "a_chi": "agente, sulle pagine ufficiali",
+      "dove": "docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md"
+    },
+    {
+      "id": "ACQUISTO-RETE",
+      "afferma": "Switch XMG1915-10EP e due NWA130BE scelti, da comprare",
+      "stato": "confermato dal proprietario il 22/12/2026",
+      "verificata_il": "2026-12-22",
+      "validita_giorni": 60,
+      "domanda": "Switch e access point sono arrivati?",
+      "a_chi": "proprietario",
+      "dove": "docs/03-spunti-di-sviluppo/23-studio-home-lab/ACQUISTI-E-CONFIGURAZIONE-DA-FINIRE.md"
+    },
+    {
+      "id": "FIREWALL-SPENTO",
+      "afferma": "Al PC firewall non è collegato nulla",
+      "stato": "riferito dal proprietario il 22/12/2026",
+      "verificata_il": "2026-12-22",
+      "validita_giorni": 60,
+      "domanda": "Il PC firewall è ancora senza niente collegato?",
+      "a_chi": "proprietario",
+      "dove": "docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md"
+    }
+  ]
+}

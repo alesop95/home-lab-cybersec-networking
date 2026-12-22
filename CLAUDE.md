@@ -83,6 +83,7 @@ Regole modulari, sotto `.claude/rules/`.
 .claude/rules/token-economy.md          pratiche di risparmio di contesto (caricare sempre)
 .claude/rules/chat-non-e-memoria.md     persistenza su disco a ogni giro e recap a campi fissi (caricare sempre)
 .claude/rules/documenti-personali.md    documenti personali mai letti senza richiesta espressa (caricare sempre)
+.claude/rules/affermazioni-verificabili.md  scadenze e domande aperte in data/scadenze.json (caricare sempre)
 .claude/rules/git-commands-format.md    formato dei comandi git consegnati all'utente
 .claude/rules/manual-screenshots.md     flusso di cattura screenshot per verifica visiva
 .claude/rules/security-permissions.md   modalita' di permesso, sandbox, sessioni autonome
@@ -111,6 +112,10 @@ tools/lint-prosa.py           segni del testo generato, avvisi da rileggere (gui
 tools/lint-ui.py              come sopra per le interfacce; istanziato perché la guida lo cita
 tools/sync-codex-skills.py    adattatori .agents/skills per Codex
 tools/latest-screenshot.ps1   screenshot più recente, per la regola manual-screenshots
+tools/guardia-pubblicazione.py  cartelle private e documenti impaginati fuori dai commit
+tools/Test-Allineamento.py    affermazioni che invecchiano, da data/scadenze.json; gira all'apertura
+tools/lint-didattica.py       racconto e schede didattiche allineati al work-log
+tools/controlli-progetto.txt  controlli propri del progetto, eseguiti da chiudi
 tools/test-documenti-personali.py  prova della regola documenti-personali; gira solo nel template
 tools/raccolta-dispositivo.ps1  raccolta in sola lettura di un PC Windows per la scheda dispositivo (anche .sh per Linux)
 tools/scheda-da-raccolta.py   scheda dispositivo anonimizzata dalla raccolta, con autotest

@@ -8,6 +8,7 @@ La raccomandazione di partenza è OPNsense a valle del Fastweb Seven. Dal 07/10/
 
 | Documento | Risultato |
 |---|---|
+| [Alternative cloud al firewall fisico](22-alternative-cloud-al-firewall-fisico.md) | studio del 22/12/2026: costo del PC OPNsense, servizi cloud gratuiti, soluzione in due tempi adottata con ADR-051 e messa in opera |
 | [Microcontrollori e microserver](19-microcontrollori-microserver-e-laboratorio-browser.md) | studio browser, MCU e host Linux, preferenza Wi-Fi con VLAN distinte, consumo da misurare |
 | [Governo sicurezza e privacy](20-governo-sicurezza-e-privacy-domestiche.md) | ISO27001 come metodo, applicabilità domestica GDPR, rischi e prove concrete |
 | [Aggiornamento OPNsense](21-aggiornamento-e-vulnerabilita-opnsense.md) | baseline26.7.7 e hotfix al29/10; aggiornamento fisico ancora da eseguire |

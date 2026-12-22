@@ -7,7 +7,7 @@ covers-paths:
   - docs/03-spunti-di-sviluppo/10-firewall-before-the-switch/**
   - docs/03-spunti-di-sviluppo/13-switch/**
   - docs/03-spunti-di-sviluppo/23-studio-home-lab/**
-last-verified-commit: ee63b19
+last-verified-commit: 4290b75
 ---
 
 # Topologia della rete
