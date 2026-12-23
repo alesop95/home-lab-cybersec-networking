@@ -59,4 +59,4 @@ La guida operativa completa è [qui](05-guida-configurazione-opnsense-in-casa.md
 
 ## Prima di comprare lo switch, 22/12/2026
 
-Switch 10EP e due access point restano la scelta e si comprano. Il firewall è da scegliere, con due porte da 2,5 Gbps e un prezzo sotto UniFi Cloud Gateway Max: i criteri sono in [La rete completa e le VLAN](23-rete-completa-e-vlan.md). Dettaglio nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).
+Switch 10EP e due access point restano la scelta e si comprano. Dal 23/12/2026 il firewall preferito è il PC con OPNsense già pronto, da confermare con la [verifica del BIOS](25-verifica-bios-del-pc-firewall.md); la riserva è Omada ER707-M2. I criteri sono in [La rete completa e le VLAN](23-rete-completa-e-vlan.md). Dettaglio nello [studio 22](22-alternative-cloud-al-firewall-fisico.md).

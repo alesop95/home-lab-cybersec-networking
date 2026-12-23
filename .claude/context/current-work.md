@@ -10,9 +10,13 @@ last-verified-commit: 4290b75
 
 # Lavoro corrente
 
+## Punto del 23/12/2026
+
+Punto di ingresso: [Quadro del progetto](../../docs/quadro-del-progetto.md). Partenza da efc8946 su main; il commit di questa chiusura si verifica alla ripresa. Firewall preferito: PC con OPNsense acceso dalle 7 alle 24, da confermare con la [verifica del BIOS](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/25-verifica-bios-del-pc-firewall.md), che farà il proprietario; Omada ER707-M2 di riserva. Orari di firewall e NAS da accordare. Ordine dei lavori: Windows, NAS, firewall, switch e access point, server. Hardware e NAS invariati dal 18/11. Aperte anche la revisione retroattiva del codice e le schede tecniche da rileggere; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
+
 ## Punto del 22/12/2026
 
-HEAD abb38b5 su main, passata del template 524d5a8 già committata. ADR-051 corretta: firewall fisico spento, router dedicato ritirato, firewall oltre 1 Gbps da scegliere, ADR-052; punto di partenza per la rete [La rete completa e le VLAN](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md); vault Obsidian in `_vault/`; ordine dei lavori come nel piano 04, prima Windows e NAS; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: hardware del PC firewall da leggere, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
+HEAD efc8946 su main. ADR-051 corretta: firewall fisico spento, router dedicato ritirato, firewall oltre 1 Gbps, ADR-052, preferito dal 23/12 il PC con OPNsense acceso dalle 7 alle 24, se si accende da solo, con Omada ER707-M2 di riserva; punto di partenza per la rete [La rete completa e le VLAN](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md); vault Obsidian in `_vault/`; ordine dei lavori come nel piano 04, prima Windows e NAS; [studio 22](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/22-alternative-cloud-al-firewall-fisico.md). Gate dei pacchetti chiuso, 11 adottati. Design system del progetto dichiarato: `privato-tecnico-sobrio`. Il quadro hardware e NAS del 18/11 è invariato. Aperte: hardware del PC firewall da leggere, revisione retroattiva del codice, due schede madri di scorta da identificare; dettaglio in [pendenze](../../docs/pendenze-aperte.md).
 
 ## Correzione della consegna,18/11/2026
 

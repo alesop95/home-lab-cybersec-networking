@@ -8,7 +8,7 @@ La progettazione documentata di una rete domestica segmentata con firewall dedic
 
 ## Il vincolo che spiega tutto il resto
 
-L'ONT dell'operatore accetta traffico solo dal MAC address del modem fornito in comodato. Una prova condotta da un fornitore, riportata nella documentazione, e la conferma esplicita dell'assistenza tecnica nel ticket di fine febbraio 2026 convergono sullo stesso esito: collegare il firewall direttamente all'ONT non funziona, e il modem dell'operatore non espone alcuna modalità bridge, PPPoE passthrough o VLAN passthrough che permetta di aggirarlo. Da qui discende la topologia adottata, in cui il firewall sta a valle del modem invece che al suo posto, con il doppio NAT che ne consegue e con la Wi-Fi del modem che resta strutturalmente fuori dal perimetro del firewall, ragione per cui la copertura wireless viene rifatta con access point appesi allo switch a valle.
+Per questa linea il collegamento diretto del firewall all'ONT non è supportato: lo indicano una prova condotta da un fornitore, riportata nella documentazione, e la risposta dell'assistenza tecnica nel ticket di fine febbraio 2026. Le pagine pubbliche dell'operatore non provano invece un vincolo generale sul MAC address. Il modem dell'operatore non espone alcuna modalità bridge, PPPoE passthrough o VLAN passthrough che permetta di aggirarlo. Da qui discende la topologia adottata, in cui il firewall sta a valle del modem invece che al suo posto, con il doppio NAT che ne consegue e con la Wi-Fi del modem che resta strutturalmente fuori dal perimetro del firewall, ragione per cui la copertura wireless viene rifatta con access point appesi allo switch a valle.
 
 La topologia bersaglio, i suoi tre livelli e le sue due zone sono disegnati in `../.claude/context/diagrams/topologia-di-rete.md`.
 
@@ -29,7 +29,7 @@ Dentro ogni cartella, il `README.md` è l'indice generato che elenca e collega i
 
 ## I percorsi di lettura consigliati
 
-Per la rete nel suo insieme si parte da [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md). Per navigare i documenti con il grafo si apre in Obsidian la cartella `_vault/`, che si crea con `python tools/vault-progetto.py crea --ignora --rete` e non copia nessun file.
+Per una visione d'insieme di macchine, scelte e lavori si parte dal [Quadro del progetto](quadro-del-progetto.md). Per la rete nel suo insieme si parte da [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md). Per navigare i documenti con il grafo si apre in Obsidian la cartella `_vault/`, che si crea con `python tools/vault-progetto.py crea --ignora --rete` e non copia nessun file.
 
 Per capire perché il firewall è dove è, si legge `02-ftth-fastweb/05-prima-del-design-della-rete-privata/` e poi `02-ftth-fastweb/07-tbc-new-i-parametri-di-accesso-wan-su-ont/`, in quest'ordine: il primo pone il problema, il secondo lo chiude con i parametri di livello 2 e 3 che servirebbero e con la ragione per cui in questa topologia non servono.
 

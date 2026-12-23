@@ -6,7 +6,8 @@ Per il punto operativo corrente si parte dal [piano complessivo del lab](03-spun
 
 ## Documenti trasversali
 
-- [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md), da leggere per primo per la rete
+- [Quadro del progetto](quadro-del-progetto.md), da leggere per primo: disegni, scelte e lavori aperti
+- [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md), il dettaglio della rete
 - [Studio integrato home lab: servizi, diagrammi, acquisti Zyxel e inventario](03-spunti-di-sviluppo/23-studio-home-lab/README.md)
 - [Registro unico delle fonti](../SOURCES.md)
 - [Mappa e note di lettura](fonti/index-fonti.md)

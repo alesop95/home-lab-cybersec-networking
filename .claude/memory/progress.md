@@ -2194,3 +2194,31 @@ Installato `vault-di-progetto`: trenta prove passate, vault verificato con zero 
 **Didattica:** nessuna, requisito e riordino senza una nuova soluzione tecnica.
 
 **Template:** nessuna.
+
+## 2026-12-22 (6), confronto dei firewall da 2,5 Gbps (2026-12-22T17:55:00+01:00)
+
+Studiati i mini PC N100 e gli apparati pronti con due porte da 2,5 Gbps. Proposto TP-Link Omada ER707-M2, da confermare; Zyxel USG FLEX 50H e 100H esclusi, perché hanno solo porte da 1 Gbps. Il motore delle bollette non era raggiungibile: costi riportati in proporzione dal calcolo del mattino. Un primo prezzo di 124 euro, dato dalla ricerca, è smentito dalla pagina del negozio: 193,82 e ricondizionato. Aggiunto `vault-progetto.py` in STACK.md, che causava l'avviso rosso all'apertura. Cinque subagent per leggere le pagine.
+
+**Didattica:** nessuna, proposta non ancora accettata.
+
+**Template:** nessuna.
+
+## 2026-12-23, conti del PC firewall a orario (2026-12-23)
+
+Scritto il documento 24 con i conti voce per voce del PC firewall acceso dalle 7 alle 24: 235,8 kWh, 58,05-63,94 euro l'anno. Il motore delle bollette è di nuovo raggiungibile e supera le verifiche; confermati i costi di Omada e N100 riportati in proporzione il giorno prima. L'accensione automatica non dipende dalla sola sveglia del BIOS: vale anche una presa con timer, se il BIOS accende il PC al ritorno della corrente. Entrambe le voci sono da verificare sulla scheda madre.
+
+**Didattica:** nessuna, conti su una scelta ancora da confermare.
+
+**Template:** nessuna.
+
+## 2026-12-23 (2), quadro del progetto, verifica del BIOS e preparazione della chiusura (2026-12-23T10:28:01+01:00)
+
+Creato `docs/quadro-del-progetto.md`, punto di ingresso unico con disegni, macchine, scelte con ADR, acquisti e lavori aperti. Scritta la procedura per la verifica del BIOS, affidata al proprietario. Confrontando gli orari è emerso che il venerdì e il sabato il NAS resta acceso fino alle 2:30 mentre il firewall si spegnerebbe alle 24: aperta una pendenza. Corretta in `README.md` e `docs/DEVELOPMENT.md` la frase che dava per generale il vincolo del terminale ottico sul MAC, che le schede dichiarano già non provato.
+
+Riordino del livello privato: file sparsi e cartelle concluse spostati in `_notes/archivio/`, indice in `_notes/INDICE.md`; niente eliminato. Recuperate nei punti fermi le tre decisioni che stavano solo nella cronologia del file di ripresa. Lezioni L-018 e L-019 registrate; il template non è stato modificato perché un'altra sessione vi ha circa 180 file non ancora salvati, e legge il registro da sé.
+
+Giorni con commit e senza voce, ricostruiti dai soli messaggi e conteggi di git, senza attestare altro: 22-23/06, impianto iniziale di `.claude`, `CLAUDE.md` e `.gitignore`; 14/07, `README.md`; 06/08, convenzione Markdown e strumenti di verifica; 02/09, consumo elettrico e finestra di accensione, registro delle fonti web, guida all'assemblaggio di TrueNAS; 09/09, inventario delle scorte e seriali nel controllo di anonimizzazione; 02/11, memoria dopo l'allineamento; 16/11, inventario hardware e allineamento del template; 07 e 09/12, riscrittura della storia, ancore rimappate, righe di codice ripristinate e percorso del token Proxmox da configurazione privata.
+
+**Didattica:** aggiornata la [scheda 13](../context/refactor-13-costo-e-funzione-del-firewall.md).
+
+**Template:** L-018, L-019.

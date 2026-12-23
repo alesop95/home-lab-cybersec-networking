@@ -282,4 +282,12 @@ Aperta. La consegna `9769b83d` chiede di revisionare a lotti il codice scritto p
 
 ### Firewall oltre 1 Gbps, 22/12/2026
 
-Aperta, ADR-052. Il firewall di casa deve reggere più di 1 Gbps con due porte da 2,5 Gbps, consumare poco e costare meno di UniFi Cloud Gateway Max. Da studiare i mini PC con porte da 2,5 Gbps, con prezzo e consumo calcolato, e da confrontare con OPNsense sul server. Requisiti e strade in [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md).
+Aperta, ADR-052. Il firewall di casa deve reggere più di 1 Gbps con due porte da 2,5 Gbps, consumare poco e costare meno di UniFi Cloud Gateway Max. Studio del 22/12/2026: TP-Link Omada ER707-M2, dal 23/12/2026 riserva del PC con OPNsense acceso dalle 7 alle 24. Per il PC vanno verificati scheda madre, accensione a orario o al ritorno della corrente nel BIOS, velocità oltre 1 Gbps e watt reali; conti in [Quanto costa il PC firewall acceso a orario](03-spunti-di-sviluppo/23-studio-home-lab/24-costi-del-pc-firewall-a-orario.md). Per la riserva, prima dell'acquisto vanno chiariti regole per porta senza controller, blocco attacchi fra le VLAN, registri verso Wazuh ed eventuale licenza. Requisiti e strade in [La rete completa e le VLAN](03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md).
+
+### Verifica del BIOS del PC firewall, 23/12/2026
+
+Aperta, in carico al proprietario, da fare appena possibile. Collegare monitor e tastiera al PC firewall, fotografare la prima schermata del BIOS e cercare la sveglia e l'accensione al ritorno della corrente, senza salvare modifiche. Decide se il PC resta il firewall, se serve un timer da presa o l'Omada di riserva, e completa il censimento dell'hardware. Passi in [Verificare il BIOS del PC firewall](03-spunti-di-sviluppo/23-studio-home-lab/25-verifica-bios-del-pc-firewall.md).
+
+### Orari di firewall e NAS da accordare, 23/12/2026
+
+Aperta. Il firewall è proposto acceso dalle 7 alle 24; il NAS è previsto dalle 7:30 alle 23:30, il venerdì e il sabato fino alle 2:30, ADR-011. In quelle due notti il NAS resterebbe irraggiungibile dalle altre reti, e il server sempre acceso resterebbe senza Internet ogni notte. Domanda al proprietario, dopo la verifica del BIOS: il firewall segue gli orari del NAS o il NAS si spegne prima di mezzanotte?

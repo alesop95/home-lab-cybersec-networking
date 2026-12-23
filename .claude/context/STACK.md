@@ -40,6 +40,7 @@ Gli strumenti in esercizio sono controlli o correttori: nessuno genera documenta
 | `tools/guardia-pubblicazione.py` | ferma il commit se una cartella privata o un documento impaginato risulta tracciato |
 | `tools/Test-Allineamento.py` | segnala le affermazioni che invecchiano, dichiarate in `data/scadenze.json`; avvisa e non blocca |
 | `tools/lint-didattica.py` | con `indice-refactor.py` e `proponi-covers-paths.py` mantiene racconto e schede didattiche |
+| `tools/vault-progetto.py` | crea e verifica il vault Obsidian in `_vault/`, fatto di soli collegamenti |
 | `tools/verifica-ripresa.py` | confronta lo stato di git con quello registrato alla chiusura; `verifica-milestone.py` controlla che cosa entra nel commit |
 | `tools/lint-doc-references.py` | riferimenti a file inesistenti; `lint-md-tables.py` controlla le tabelle e `check-eol.py` i fine riga |
 | `tools/misura-istruzioni.py` | carico delle istruzioni sempre attive |
@@ -71,7 +72,7 @@ Nessuno di questi componenti è in esercizio, tranne dove indicato. La colonna d
 |---|---|---|
 | Terminazione ottica | ONT dell'operatore, Zyxel PM5100-T1 | in esercizio, fornito e gestito dall'operatore |
 | Apparato di frontiera | modem dell'operatore, con Wi-Fi 7 e fonia VoIP | in esercizio, non sostituibile |
-| Firewall e router interno | OPNsense 25.7 su x86 dedicato | sistema installato il 16/01/2026, non configurato |
+| Firewall e router interno | OPNsense 25.7 su x86 dedicato | sistema installato il 16/01/2026, non configurato, PC spento; dal 23/12/2026 preferito come firewall acceso a orario, ADR-052 |
 | Hardware del firewall | i3 di settima generazione, 8 GB RAM, SSD SATA 120 GB, NIC integrata 1 GbE più due TP-Link TX201 a 2,5 Gbps su chipset Realtek RTL8125B | assemblato |
 | Switch | Zyxel XMG1915-10EP, managed, 8 porte 2,5 GbE PoE++ con budget di 130 W più 2 SFP+ a 10 Gbps (ADR-017) | deciso il 07/10/2026, non acquistato |
 | Access point | due AP Zyxel NWA130BE Wi-Fi 7, tre bande, 802.1X/RADIUS e SNMP, cablati e alimentati dallo switch al terzo e al secondo piano, con roaming fra i due (ADR-018, ADR-024) | decisi, cavi posati, non acquistati |

@@ -117,3 +117,11 @@ Il modello AGENTS.md nomina .claude/instradamento-modelli.json, che è facoltati
 ## L-017 - 2026-12-22 - Il marcatore di consegna resta attivo dopo il commit se un file consegnato viene ritoccato
 
 Il 22/12/2026 la passata era già committata per intero, ma il marcatore allineamento-in-sospeso.json in .git elenca i file per nome: una modifica successiva e legittima ad AGENTS.md lo ha fatto sembrare ancora in attesa e verifica-milestone fermava chiudi. Proposta: registrare l'impronta di ogni file consegnato e considerare conclusa la voce quando HEAD contiene quel contenuto. Inoltre chiudi -SoloControlli dovrebbe eseguire anche verifica-milestone, perché dice «Controlli verdi» su un albero che poi rifiuta (stesso buco di L-013).
+
+## L-018 - 2026-12-23 - Il confronto comincia da ciò che si possiede già
+
+Il 22 e 23/12/2026, dovendo ridurre il costo di una macchina, l'agente ha scartato presto l'uso ridotto di quella esistente e ha proposto in successione tre apparati da comprare, passando da un tipo di componente a un altro senza spiegare il perché. Il proprietario ha chiesto più volte come si fosse arrivati lì, e la soluzione preferita è risultata la macchina già posseduta, accesa a orario. Proposta: in uno studio di sostituzione la prima riga della tabella è sempre ciò che c'è già, anche usato meno; i vincoli che escludono candidati, come velocità e tetto di spesa, si chiedono prima di confrontare prodotti; una proposta che cambia tipo di componente dichiara la catena di esclusioni che porta lì.
+
+## L-019 - 2026-12-23 - Gli orari di macchine dipendenti si confrontano fra loro
+
+Il 23/12/2026 è stato proposto un orario di accensione per il firewall calcolandone soltanto il costo. Una decisione di tre mesi prima teneva acceso il NAS due notti a settimana oltre lo spegnimento del firewall da cui dipende per essere raggiunto. Nessun controllo lo segnalava e la discrepanza è emersa rileggendo tutte le decisioni per il quadro d'insieme. Proposta: quando si fissa una finestra di accensione o di manutenzione si cercano nella memoria le finestre già decise per le macchine che ne dipendono, e si scrivono nella stessa tabella.

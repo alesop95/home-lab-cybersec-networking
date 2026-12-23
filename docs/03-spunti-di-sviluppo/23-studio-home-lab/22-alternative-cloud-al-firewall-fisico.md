@@ -66,6 +66,8 @@ Lo spegnimento notturno dalle 0 alle 7 toglie circa 25 euro l'anno su 89. L'acce
 
 L'accensione a orario ha quindi senso per un firewall usato come laboratorio, con la casa collegata al Seven. Non è adatta a un firewall da cui dipende la rete di casa.
 
+Aggiornamento del 23/12/2026. Il proprietario valuta comunque il PC acceso dalle 7 alle 24, sapendo che di notte la rete dietro il firewall si ferma. Conti e modi di accensione in [Quanto costa il PC firewall acceso a orario](24-costi-del-pc-firewall-a-orario.md).
+
 ## Quando servirà separare le reti
 
 Il progetto prevede sei VLAN, e per filtrarne il traffico serve un punto di controllo locale. Le strade lette sono tre.

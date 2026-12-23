@@ -664,3 +664,15 @@ Contesto. La linea arriva a 2,5 Gbps in ricezione e il proprietario vuole usarla
 Decisione. Il firewall deve avere ingresso e uscita a 2,5 Gbps. UniFi Cloud Gateway Ultra e MikroTik hEX S sono esclusi per la velocità, UniFi Cloud Gateway Max per il prezzo. Il progetto adotta il pacchetto `vault-di-progetto`, prima rimandato, e toglie dalla documentazione i sette file rimasti vuoti dalla conversione. La versione impaginata della rete si genera nel livello privato, perché i valori del design system non entrano nel repository pubblico.
 
 Conseguenze. Restano da confrontare OPNsense sul PC esistente, OPNsense sul server e un mini PC a basso consumo. Il documento di partenza per la rete diventa `docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md`.
+
+### Aggiunta ad ADR-052 del 22/12/2026: proposta per il modello
+
+Stato: proposta, non accettata. TP-Link Omada ER707-M2, circa 188 euro, 7,1 W massimi dichiarati senza USB, 1,5 Gbps in TCP con il blocco attacchi. Il mini PC N100 costa almeno altrettanto secondo i prezzi letti, consuma di più e nell'unica misura trovata scende a circa 500 Mbps con Suricata. Confronto e punti da chiarire in [La rete completa e le VLAN](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/23-rete-completa-e-vlan.md).
+
+### Aggiunta ad ADR-052 del 23/12/2026: PC firewall a orario
+
+Stato: orientamento del proprietario, da confermare dopo la verifica del BIOS. Il PC con OPNsense acceso dalle 7 alle 24 è la strada preferita, TP-Link Omada ER707-M2 la riserva. Costo 58-64 euro l'anno su 38 W stimati; l'Omada recupera il prezzo in 4,0-4,4 anni. Supera lo scarto dell'accensione a orario scritto in ADR-051, accettando che di notte la rete dietro il firewall si fermi. Le due TX201 resterebbero nel PC firewall. Conti in [Quanto costa il PC firewall acceso a orario](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/24-costi-del-pc-firewall-a-orario.md).
+
+### Precisazione di ADR-052 del 23/12/2026: verifica e orari
+
+Il proprietario conferma che eseguirà la verifica del BIOS e la considera prioritaria. L'accensione automatica può venire dalla sveglia del BIOS o da un timer da presa con l'accensione al ritorno della corrente. L'orario va accordato con la finestra del NAS di ADR-011. Se il PC è confermato, cade la sospensione di WireGuard e Suricata su OPNsense scritta in ADR-051. Procedura in [Verificare il BIOS del PC firewall](../../docs/03-spunti-di-sviluppo/23-studio-home-lab/25-verifica-bios-del-pc-firewall.md).

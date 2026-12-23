@@ -149,3 +149,5 @@ Contesto. Il proprietario chiede di sostituire il PC OPNsense perché acceso in 
 Com'era e perché era fragile. Il costo era stimato con il solo prezzo all'ingrosso e la macchina era trattata come un blocco unico, da tenere o da togliere.
 
 Il salto e perché è meglio. ADR-051 assegna ogni funzione a chi può svolgerla e rimanda l'apparato locale a quando serviranno le VLAN. Dettaglio nella [scheda 13](refactor-13-costo-e-funzione-del-firewall.md).
+
+Aggiornamento del 23/12/2026. Il PC esistente, tolto troppo presto dal confronto, torna la strada preferita una volta calcolato a orario. Il confronto completo tiene sempre in tabella ciò che si possiede già.

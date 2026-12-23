@@ -11,15 +11,16 @@ Quasi tutto è progettazione, non stato di fatto, e vale la pena dirlo prima di 
 | Componente | Stato |
 |---|---|
 | Indirizzo pubblico statico dall'operatore | ottenuto |
-| Sistema operativo del firewall | installato il 16/01/2026, rete non configurata |
+| Firewall | PC con OPNsense installato il 16/01/2026, spento e non configurato; proposto acceso a orario |
 | Assegnazione delle interfacce a WAN, LAN e DMZ | da fare |
 | Switch gestito | scelto, non acquistato |
-| Access point a valle del firewall | da acquistare |
-| Virtualizzazione, DNS interno, monitoraggio, storage | pianificati |
+| Access point a valle del firewall | due modelli scelti, non acquistati |
+| Storage di rete | TrueNAS avviato al banco, condivisioni da completare |
+| Virtualizzazione, DNS interno, monitoraggio | pianificati |
 
 ## Il vincolo che determina tutta l'architettura
 
-Il terminale ottico dell'operatore accetta traffico solo dall'indirizzo hardware del modem fornito in comodato, e quel modem non espone alcuna modalità bridge o passthrough. Una prova sul campo e la conferma esplicita dell'assistenza convergono sullo stesso esito: il firewall non può essere l'apparato di frontiera.
+Per questa linea l'assistenza e una prova di terzi hanno escluso il collegamento diretto del firewall al terminale ottico, e il modem fornito in comodato non espone alcuna modalità bridge o passthrough. Le pagine pubbliche dell'operatore non provano un vincolo generale, quindi la conclusione vale per questa linea: qui il firewall non è l'apparato di frontiera.
 
 Ne discende la topologia adottata, con il firewall a valle del modem invece che al suo posto.
 
@@ -34,6 +35,8 @@ fibra -> PTO -> ONT -> MODEM operatore -> FIREWALL -> SWITCH -> access point
 Le due conseguenze accettate sono il doppio NAT, strutturale e non eliminabile, e la rete wireless del modem che resta fuori dal perimetro del firewall finché non viene sostituita da access point a valle. La seconda non è un dettaglio: è la ragione per cui gli access point non sono un accessorio del progetto ma il suo completamento.
 
 ## Da dove si comincia a leggere
+
+Il [quadro del progetto](docs/quadro-del-progetto.md) raccoglie in un documento solo i disegni, le scelte e i lavori aperti.
 
 Il [nuovo studio integrato](docs/03-spunti-di-sviluppo/23-studio-home-lab/README.md), del 22/09/2026, raccoglie diagrammi, servizi gratuiti, confronto switch/AP Zyxel e inventario documentale. Le fonti hanno un [registro unico](SOURCES.md) e [note di lettura](docs/fonti/index-fonti.md). È un filone di progettazione parallelo all'assemblaggio NAS, non un verbale di configurazioni eseguite.
 

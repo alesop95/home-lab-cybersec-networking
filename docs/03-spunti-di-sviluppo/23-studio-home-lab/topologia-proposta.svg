@@ -84,7 +84,7 @@
   <text x="232" y="464" class="m">LAN 2,5G del Seven → WAN OPNsense</text>
 
   <rect x="60" y="518" width="380" height="150" rx="8" class="ok"/>
-  <text x="76" y="542" class="n">Firewall · apparato da scegliere</text>
+  <text x="76" y="542" class="n">Firewall · PC con OPNsense, da confermare</text>
   <text x="76" y="562">regole di progetto in forma OPNsense</text>
   <text x="76" y="581">NAT n. 2 · firewall · DHCP · DNS · WireGuard</text>
   <text x="76" y="600">routing fra VLAN: è il solo che instrada</text>

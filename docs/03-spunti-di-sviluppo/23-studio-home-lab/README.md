@@ -9,6 +9,8 @@ La raccomandazione di partenza è OPNsense a valle del Fastweb Seven. Dal 07/10/
 | Documento | Risultato |
 |---|---|
 | [La rete completa e le VLAN](23-rete-completa-e-vlan.md) | punto di partenza: topologia, VLAN, permessi, velocità, firewall da scegliere e acquisti al 22/12/2026 |
+| [Verifica del BIOS del PC firewall](25-verifica-bios-del-pc-firewall.md) | procedura del 23/12/2026: sveglia, accensione al ritorno della corrente, modelli da leggere |
+| [Costi del PC firewall a orario](24-costi-del-pc-firewall-a-orario.md) | conti del 23/12/2026: corrente dalle 7 alle 24, confronto con Omada, modi per accenderlo da solo |
 | [Alternative cloud al firewall fisico](22-alternative-cloud-al-firewall-fisico.md) | studio del 22/12/2026: costo del PC OPNsense, servizi cloud gratuiti, soluzione in due tempi adottata con ADR-051 e messa in opera |
 | [Microcontrollori e microserver](19-microcontrollori-microserver-e-laboratorio-browser.md) | studio browser, MCU e host Linux, preferenza Wi-Fi con VLAN distinte, consumo da misurare |
 | [Governo sicurezza e privacy](20-governo-sicurezza-e-privacy-domestiche.md) | ISO27001 come metodo, applicabilità domestica GDPR, rischi e prove concrete |
